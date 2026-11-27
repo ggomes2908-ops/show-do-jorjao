@@ -1,0 +1,52 @@
+{
+  "version": "V24",
+  "base": "show-do-jorjao-main(2).zip",
+  "base_v28_used": false,
+  "checks": {
+    "node_syntax_app_js": true,
+    "node_syntax_questions_js": true,
+    "node_syntax_cloud_config_js": true,
+    "question_bank_total": 1440,
+    "categories": 18,
+    "questions_per_category": 80,
+    "new_categories": {
+      "Astronomia": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Cinema, Séries e Cultura Pop": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Mitologia e Civilizações Antigas": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Filosofia e Pensamento": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Medicina e Corpo Humano": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      }
+    },
+    "team_distribution_tested_for_players": "2–10",
+    "draft_validation": true,
+    "classic_and_speed_scoring": true,
+    "individual_match_summary": true,
+    "team_battle_excluded_from_permanent_individual_stats": true,
+    "all_static_js_dom_selectors_found": true,
+    "automated_test_command": "node tests/v24-team-battle.test.cjs",
+    "automated_test_result": "PASS"
+  },
+  "not_tested": [
+    "Full interactive browser session: headless Chromium could not run reliably in this environment.",
+    "Live Supabase connection, permissions, question reservation RPC and avatar loading; these require the hosted project to be available."
+  ]
+}

@@ -448,3 +448,121 @@ body.modal-open{overflow:hidden}
 .roulette-impact-table-head{margin-top:26px;padding:0 14px 10px;color:#aeb5c9;font-size:.68rem;font-weight:900;letter-spacing:.08em}.roulette-impact-rows{display:grid;gap:8px}.roulette-impact-row{padding:14px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(255,255,255,.045);animation:rouletteImpactEnter .45s both}.roulette-impact-row:nth-child(2){animation-delay:.06s}.roulette-impact-row:nth-child(3){animation-delay:.12s}.roulette-impact-row:nth-child(4){animation-delay:.18s}.roulette-impact-row:nth-child(5){animation-delay:.24s}.roulette-impact-player{text-align:left;font-weight:850}.roulette-impact-before{color:#aeb5c9}.roulette-impact-arrow{color:#f6c95c;font-size:1.2rem}.roulette-impact-after{font-size:1.35rem;animation:rouletteScorePop .55s both}.roulette-impact-after small,.roulette-impact-before small{font-size:.58em;opacity:.7}.roulette-impact-delta{font-size:.72rem;font-weight:900;letter-spacing:.035em}.roulette-impact-row .positive{color:#64d99b}.roulette-impact-row .negative{color:#ff7777}.roulette-impact-row .neutral{color:#b9c1d2}.roulette-impact-foot{margin:18px 0!important;font-size:.9rem}.roulette-impact-card .btn{margin-top:8px;min-width:min(100%,360px)}
 @keyframes rouletteImpactEnter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes rouletteScorePop{0%{transform:scale(.72);opacity:.2}65%{transform:scale(1.16)}100%{transform:scale(1);opacity:1}}
 @media(max-width:600px){.roulette-impact-card{padding:18px 12px;margin:10px auto}.roulette-impact-table-head,.roulette-impact-row{grid-template-columns:minmax(78px,1.25fr) minmax(42px,.65fr) 14px minmax(48px,.75fr)}.roulette-impact-table-head span:last-child{display:none}.roulette-impact-delta{grid-column:1/-1;text-align:right;margin-top:-3px}.roulette-impact-table-head{font-size:.58rem;gap:5px;padding-inline:8px}.roulette-impact-row{gap:5px;padding:12px 8px}.roulette-impact-player{font-size:.82rem;overflow-wrap:anywhere}.roulette-impact-after{font-size:1.12rem}.roulette-impact-before{font-size:.82rem}.roulette-impact-arrow{font-size:1rem}}
+
+
+/* V24 — Batalha de Equipes */
+.team-battle-options{margin:18px 0;padding:18px;border:1px solid rgba(212,175,55,.25);border-radius:16px;background:rgba(212,175,55,.045)}
+.team-battle-options>strong{display:block;margin-bottom:12px;color:var(--gold,#d4af37)}
+.team-formation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.battle-panel{max-width:900px;margin:28px auto;padding:clamp(22px,4vw,42px)}
+.battle-panel h1{margin:10px 0 18px}
+.captain-selects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
+.captain-selects label{display:grid;gap:8px;font-weight:700}
+.captain-selects select{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line,rgba(255,255,255,.15));background:#171717;color:inherit}
+.draft-player-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.draft-player{display:flex;flex-direction:column;gap:6px;text-align:left;padding:15px;border-radius:12px;border:1px solid rgba(212,175,55,.28);background:rgba(255,255,255,.04);color:inherit;cursor:pointer}
+.draft-player:hover{border-color:var(--gold,#d4af37);background:rgba(212,175,55,.08)}
+.draft-player span{font-size:.82rem;opacity:.7}
+.battle-scoreboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+.battle-team-score{display:flex;flex-direction:column;gap:8px;padding:18px;border:1px solid rgba(212,175,55,.3);border-radius:14px;background:rgba(255,255,255,.035)}
+.battle-team-score b{font-size:2.4rem;color:var(--gold,#d4af37)}
+.battle-team-score span{font-size:.8rem;opacity:.7;line-height:1.5}
+#battle-match-summary{margin-top:24px;text-align:left}
+#battle-match-summary li{margin:10px 0;line-height:1.5}
+@media(max-width:620px){.team-formation-grid,.captain-selects,.draft-player-grid,.battle-scoreboard{grid-template-columns:1fr}.battle-panel{margin:14px auto}}
+
+
+/* V24 · Batalha de Equipes: perfis, draft e desempenho da partida */
+.battle-player-line{display:flex;align-items:center;gap:10px;min-width:0}
+.battle-player-avatar{width:42px;height:42px;flex:0 0 42px;border-radius:50%;object-fit:cover;border:1px solid rgba(212,175,55,.55);background:#252525}
+.battle-player-avatar-fallback{display:inline-flex;align-items:center;justify-content:center;color:var(--gold,#d4af37);font-weight:800;font-size:1rem}
+.battle-player-meta{display:flex;flex-direction:column;gap:3px;min-width:0}
+.battle-player-meta b{overflow-wrap:anywhere}
+.battle-player-meta small,.captain-performance{font-size:.76rem;opacity:.72}
+.captain-preview{display:flex;align-items:center;gap:9px;min-height:48px;padding:8px 10px;border:1px solid rgba(212,175,55,.2);border-radius:10px;background:rgba(255,255,255,.025)}
+.draft-team-previews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 24px}
+.draft-team-preview{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid rgba(212,175,55,.25);border-radius:12px;background:rgba(255,255,255,.025)}
+.draft-team-preview h3{margin:0 0 3px;font-size:.95rem;color:var(--gold,#d4af37)}
+.draft-player{align-items:flex-start}
+.draft-player .battle-player-line{width:100%}
+.battle-team-roster{display:flex;flex-direction:column;gap:9px}
+.battle-team-roster .battle-player-avatar{width:34px;height:34px;flex-basis:34px}
+.battle-team-roster .battle-player-meta small{font-size:.7rem}
+.battle-individual-summaries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.battle-individual-summary{padding:14px;border:1px solid rgba(212,175,55,.2);border-radius:12px;background:rgba(255,255,255,.025)}
+.battle-individual-summary h4{margin:0 0 12px}
+.battle-summary-player{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px;padding:9px 0;border-top:1px solid rgba(255,255,255,.07)}
+.battle-summary-player>small{grid-column:1/-1;margin-left:52px;opacity:.7}
+@media(max-width:620px){.draft-team-previews,.battle-individual-summaries{grid-template-columns:1fr}.captain-preview{flex-wrap:wrap}}
+
+
+/* V26 — ajustes de identidade e funcionamento da Batalha de Equipes */
+.team-name-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.team-name-fields label{display:grid;gap:7px;font-size:13px;font-weight:700;color:var(--text)}
+.team-name-fields input{width:100%;min-width:0;padding:12px 13px;border:1px solid var(--line,rgba(255,255,255,.15));border-radius:10px;background:#171d2a;color:var(--text);font:600 14px 'DM Sans';outline:none}
+.team-name-fields input:focus{border-color:var(--gold,#d4af37);box-shadow:0 0 0 3px rgba(212,175,55,.12)}
+#screen-battle-question .answers-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+#screen-battle-question .answer-option{width:100%;min-width:0;min-height:76px}
+#battle-pass-avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+#battle-pass-avatar .battle-player-avatar{width:100%;height:100%;flex:1 1 auto;border:0;border-radius:inherit;object-fit:cover}
+#battle-pass-avatar .battle-player-avatar-fallback{width:100%;height:100%;font-size:42px}
+.battle-scoreboard{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.battle-team-score{align-items:center;text-align:center;min-height:150px;justify-content:center}
+.battle-team-score strong{font-size:1rem;letter-spacing:.04em;color:var(--gold,#d4af37)}
+.battle-team-score b{font:700 clamp(2.5rem,6vw,3.5rem) 'Space Grotesk';line-height:1}
+.battle-team-score small{font-size:.78rem;color:var(--muted);opacity:.85}
+.battle-draw-overlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:rgba(5,9,16,.88);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.battle-draw-overlay.is-visible{opacity:1;visibility:visible}
+.battle-draw-card{width:min(520px,100%);padding:34px 26px;text-align:center;border:1px solid rgba(212,175,55,.5);border-radius:20px;background:linear-gradient(145deg,#192338,#101725);box-shadow:0 25px 90px #0009}
+.battle-draw-card h2{margin:12px 0 24px;font:700 clamp(22px,4vw,30px) 'Space Grotesk'}
+.battle-draw-name{min-height:68px;display:grid;place-items:center;padding:12px;border-radius:12px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);font:700 clamp(22px,5vw,34px) 'Space Grotesk';color:#f4d47d;animation:drawPulse .18s ease-in-out infinite alternate}
+.battle-draw-track{height:5px;margin-top:22px;border-radius:99px;background:#ffffff18;overflow:hidden}
+.battle-draw-track span{display:block;width:35%;height:100%;border-radius:99px;background:linear-gradient(90deg,#a77c2b,#f4d47d);animation:drawTrack 1s ease-in-out infinite}
+.battle-draw-overlay.is-winner .battle-draw-name{animation:drawWinner .35s ease both;border-color:#f4d47d}
+@keyframes drawPulse{from{transform:scale(.99);opacity:.8}to{transform:scale(1.01);opacity:1}}
+@keyframes drawTrack{from{transform:translateX(-110%)}to{transform:translateX(300%)}}
+@keyframes drawWinner{50%{transform:scale(1.06);box-shadow:0 0 35px #d4af3740}to{transform:scale(1)}}
+@media(max-width:620px){.team-name-fields{grid-template-columns:1fr}#screen-battle-question .answers-grid{grid-template-columns:1fr}.battle-scoreboard{grid-template-columns:repeat(2,minmax(0,1fr))!important}.battle-team-score{padding:14px 8px}}
+@media(prefers-reduced-motion:reduce){.battle-draw-name,.battle-draw-track span{animation:none!important}}
+
+/* V27 — Batalha casual por equipes: resumo, turno coletivo e placar */
+#screen-battle-teams .battle-team-name-label{display:grid;gap:7px;margin-top:14px;font-size:.82rem;font-weight:700;color:var(--muted)}
+#screen-battle-teams .battle-team-name-label input{width:100%;padding:11px 12px;border:1px solid var(--line,rgba(255,255,255,.15));border-radius:10px;background:#111827;color:var(--text);font:600 14px 'DM Sans'}
+#screen-battle-teams .draft-team-previews{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.battle-team-turn-avatars{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;padding:8px}
+.battle-team-turn-avatars .battle-player-avatar{width:66px;height:66px;flex:0 0 66px;border-radius:18px;border:2px solid rgba(212,175,55,.65)}
+.battle-team-turn-avatars .battle-player-avatar-fallback{font-size:26px}
+#battle-turn-list .turn-chip.active{border-color:var(--gold,#d4af37);color:var(--gold,#f4d47d);background:rgba(212,175,55,.12)}
+#battle-score-mini{max-width:min(58vw,720px);overflow:visible;white-space:normal;text-align:right;line-height:1.5;font-weight:800;color:var(--gold,#f4d47d)}
+#screen-battle-reveal .battle-scoreboard,#screen-battle-results .battle-scoreboard{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
+#screen-battle-reveal .battle-team-score,#screen-battle-results .battle-team-score{min-height:125px}
+#screen-battle-question .question-wrap{max-width:1050px}
+@media(max-width:620px){#battle-score-mini{max-width:48vw;font-size:.7rem}.battle-team-turn-avatars .battle-player-avatar{width:52px;height:52px;flex-basis:52px}}
+.battle-live-score{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;max-width:1050px;margin:16px auto 4px;padding:0 12px}
+.battle-live-score .battle-team-score{min-height:86px;padding:12px 14px;display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;gap:4px 12px}
+.battle-live-score .battle-team-score strong{font-size:.86rem;overflow-wrap:anywhere}
+.battle-live-score .battle-team-score b{font-size:1.8rem;grid-column:2;grid-row:1/3}
+.battle-live-score .battle-team-score small{font-size:.68rem}
+#battle-pass-avatar.pass-avatar{width:min(100%,560px);height:auto;min-height:104px;padding:10px;overflow:visible;border-radius:18px}
+.battle-team-turn-avatars .battle-player-avatar{width:54px;height:54px;flex:0 0 54px;border-radius:14px}
+@media(max-width:620px){#battle-pass-avatar.pass-avatar{width:100%;min-height:90px}.battle-team-turn-avatars .battle-player-avatar{width:44px;height:44px;flex-basis:44px}}
+
+
+/* V28 — fotos compactas no padrão das telas individuais */
+#battle-pass-avatar.pass-avatar{width:104px;height:104px;min-height:104px;padding:5px;overflow:hidden;border-radius:26px;display:grid;place-items:center}
+#battle-pass-avatar .battle-team-turn-avatars{width:100%;height:100%;display:grid;grid-template-columns:repeat(3,28px);grid-auto-rows:28px;align-content:center;justify-content:center;gap:3px;padding:0}
+#battle-pass-avatar .battle-team-turn-avatars .battle-player-avatar{width:28px;height:28px;min-width:28px;flex:0 0 28px;border-radius:9px;border:1.5px solid rgba(212,175,55,.65);object-fit:cover}
+#battle-pass-avatar .battle-team-turn-avatars .battle-player-avatar-fallback{font-size:14px}
+#battle-pass-avatar .battle-team-turn-avatars.single{display:flex;align-items:center;justify-content:center}
+#battle-pass-avatar .battle-team-turn-avatars.single .battle-player-avatar{width:76px;height:76px;min-width:76px;flex:0 0 76px;border-radius:20px;border-width:2px}
+#battle-pass-avatar .battle-team-turn-avatars.single .battle-player-avatar-fallback{font-size:32px}
+@media(max-width:620px){#battle-pass-avatar.pass-avatar{width:104px;height:104px;min-height:104px}.battle-team-turn-avatars .battle-player-avatar{width:28px;height:28px;flex-basis:28px}}
+
+/* V29 — separação entre modo de jogo e formato das perguntas */
+.game-mode-grid,.game-format-grid{margin-bottom:16px}
+.game-mode-grid .mode-card,.game-format-grid .mode-card{min-height:116px}
+.battle-round-answer-list{grid-column:1/-1;width:100%;padding:12px 16px;border-top:1px solid #ffffff18;text-align:left}
+.battle-round-answer-list p{padding:9px 0;border-bottom:1px solid #ffffff12;line-height:1.6}
+#battle-jorjao-placeholder{width:min(100%,250px);aspect-ratio:1/1;height:auto}
+#battle-jorjao-placeholder img{width:100%;height:100%;object-fit:contain;max-height:none}
+@media(max-width:620px){.game-mode-grid .mode-card,.game-format-grid .mode-card{min-height:0}}

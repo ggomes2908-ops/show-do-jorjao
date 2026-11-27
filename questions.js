@@ -1,4 +1,4 @@
-// Show do Jorjão V23 — alternativas incorretas revisadas (coerência de tipo e tamanho).
+// Show do Jorjão V30 — revisão editorial das alternativas.
 window.QUIZ_QUESTIONS = [
   {
     "id": "gen01",
@@ -5746,12 +5746,12 @@ window.QUIZ_QUESTIONS = [
     "category": "Conhecimento geral",
     "q": "Quem exerce o controle externo da administração federal com auxílio do TCU?",
     "a": [
-      "Eliminar toda incerteza",
-      "Congresso Nacional",
-      "Garantir que a hipótese esteja correta",
-      "Aumentar o tamanho do efeito"
+      "Senado Federal",
+      "Câmara dos Deputados",
+      "Controladoria-Geral da União",
+      "Congresso Nacional"
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": "A competência é do Congresso Nacional, com auxílio do Tribunal de Contas da União."
   },
   {
@@ -14559,5 +14559,5605 @@ window.QUIZ_QUESTIONS = [
     ],
     "correct": 3,
     "explanation": "O CLT é formado por camadas cruzadas de madeira coladas."
+  },
+  {
+    "id": "v24_ast_001",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual planeta do Sistema Solar possui o maior diâmetro equatorial?",
+    "a": [
+      "Saturno",
+      "Júpiter",
+      "Mercúrio",
+      "Netuno"
+    ],
+    "correct": 1,
+    "explanation": "Júpiter é o maior planeta tanto em massa quanto em diâmetro do Sistema Solar."
+  },
+  {
+    "id": "v24_ast_002",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual fator explica principalmente por que Vênus é mais quente que Mercúrio, apesar de estar mais distante do Sol?",
+    "a": [
+      "A reflexão quase total da radiação solar por suas nuvens",
+      "O intenso efeito estufa de sua atmosfera rica em dióxido de carbono",
+      "A maior produção interna de energia por fusão nuclear",
+      "A presença de um núcleo líquido maior que o de Mercúrio"
+    ],
+    "correct": 1,
+    "explanation": "A atmosfera venusiana densa, rica em CO₂, produz um efeito estufa extremo."
+  },
+  {
+    "id": "v24_ast_003",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual característica espectral e geológica contribui para a aparência avermelhada de Marte?",
+    "a": [
+      "Óxidos de ferro presentes na poeira e no regolito",
+      "Depósitos de enxofre associados à atividade vulcânica",
+      "Compostos orgânicos escuros acumulados no regolito",
+      "Silicatos ricos em magnésio expostos na superfície"
+    ],
+    "correct": 0,
+    "explanation": "Óxidos de ferro na poeira marciana dão ao planeta sua coloração avermelhada."
+  },
+  {
+    "id": "v24_ast_004",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Em termos astronômicos, por que o Sol é classificado como uma estrela da sequência principal?",
+    "a": [
+      "Porque gera energia principalmente pela contração gravitacional",
+      "Porque converte hélio em carbono por fusão em seu núcleo",
+      "Porque já esgotou o hidrogênio e iniciou a fusão de carbono",
+      "Porque funde hidrogênio em hélio em seu núcleo em equilíbrio hidrostático"
+    ],
+    "correct": 3,
+    "explanation": "O Sol está na sequência principal, fase em que a fusão de hidrogênio sustenta a estrela."
+  },
+  {
+    "id": "v24_ast_005",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Como se chama a galáxia que abriga o Sistema Solar?",
+    "a": [
+      "Andrômeda",
+      "Grande Nuvem de Magalhães",
+      "Via Láctea",
+      "Galáxia do Triângulo"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Via Láctea."
+  },
+  {
+    "id": "v24_ast_006",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Por que a unidade ano-luz é inadequada para expressar diretamente a duração de um evento?",
+    "a": [
+      "Porque mede velocidade, não duração de eventos",
+      "Porque é uma unidade de distância, não de tempo",
+      "Porque depende da massa do corpo observado",
+      "Porque só pode ser usada para distâncias no Sistema Solar"
+    ],
+    "correct": 1,
+    "explanation": "Ano-luz é a distância percorrida pela luz no vácuo durante um ano."
+  },
+  {
+    "id": "v24_ast_007",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual foi o primeiro satélite artificial?",
+    "a": [
+      "Vanguard 1",
+      "Sputnik 1",
+      "Sputnik 2",
+      "Explorer 1"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Sputnik 1."
+  },
+  {
+    "id": "v24_ast_008",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Quem foi o primeiro ser humano a viajar ao espaço?",
+    "a": [
+      "Alan Shepard",
+      "Alexei Leonov",
+      "Buzz Aldrin",
+      "Yuri Gagarin"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Yuri Gagarin."
+  },
+  {
+    "id": "v24_ast_009",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Em que ano ocorreu o primeiro pouso tripulado na Lua?",
+    "a": [
+      "1970",
+      "1969",
+      "1972",
+      "1968"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é 1969."
+  },
+  {
+    "id": "v24_ast_010",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Quem foi a primeira mulher a viajar ao espaço?",
+    "a": [
+      "Alexei Leonov",
+      "Neil Armstrong",
+      "Valentina Tereshkova",
+      "Yuri Gagarin"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Valentina Tereshkova."
+  },
+  {
+    "id": "v24_ast_011",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual telescópio espacial foi lançado em 1990?",
+    "a": [
+      "Kepler",
+      "Euclid",
+      "Hubble",
+      "Spitzer"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Hubble."
+  },
+  {
+    "id": "v24_ast_012",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual telescópio espacial observa principalmente no infravermelho?",
+    "a": [
+      "Herschel",
+      "Spitzer",
+      "Chandra",
+      "James Webb"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é James Webb."
+  },
+  {
+    "id": "v24_ast_013",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual planeta possui o sistema de anéis mais proeminente?",
+    "a": [
+      "Mercúrio",
+      "Netuno",
+      "Júpiter",
+      "Saturno"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Saturno."
+  },
+  {
+    "id": "v24_ast_014",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual planeta tem o eixo de rotação extremamente inclinado?",
+    "a": [
+      "Urano",
+      "Vênus",
+      "Terra",
+      "Marte"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Urano."
+  },
+  {
+    "id": "v24_ast_015",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual planeta foi descoberto por cálculos matemáticos antes da observação?",
+    "a": [
+      "Terra",
+      "Netuno",
+      "Urano",
+      "Saturno"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Netuno."
+  },
+  {
+    "id": "v24_ast_016",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Como é classificado Plutão desde 2006?",
+    "a": [
+      "Objeto transnetuniano",
+      "Planeta anão",
+      "Planeta rochoso",
+      "Asteroide"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Planeta anão."
+  },
+  {
+    "id": "v24_ast_017",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual é o maior objeto do cinturão de asteroides?",
+    "a": [
+      "Vesta",
+      "Hígia",
+      "Ceres",
+      "Palas"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Ceres."
+  },
+  {
+    "id": "v24_ast_018",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual é a maior lua natural do Sistema Solar?",
+    "a": [
+      "Calisto",
+      "Tritão",
+      "Ganimedes",
+      "Encélado"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Ganimedes."
+  },
+  {
+    "id": "v24_ast_019",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Titã é satélite natural de qual planeta?",
+    "a": [
+      "Saturno",
+      "Netuno",
+      "Júpiter",
+      "Mercúrio"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Saturno."
+  },
+  {
+    "id": "v24_ast_020",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Europa é uma lua de qual planeta?",
+    "a": [
+      "Mercúrio",
+      "Saturno",
+      "Netuno",
+      "Júpiter"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Júpiter."
+  },
+  {
+    "id": "v24_ast_021",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Fobos orbita qual planeta?",
+    "a": [
+      "Marte",
+      "Terra",
+      "Urano",
+      "Vênus"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Marte."
+  },
+  {
+    "id": "v24_ast_022",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual planeta não possui luas naturais?",
+    "a": [
+      "Mercúrio",
+      "Saturno",
+      "Júpiter",
+      "Netuno"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Mercúrio."
+  },
+  {
+    "id": "v24_ast_023",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual planeta gira em sentido retrógrado?",
+    "a": [
+      "Vênus",
+      "Urano",
+      "Marte",
+      "Terra"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Vênus."
+  },
+  {
+    "id": "v24_ast_024",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual estrutura atmosférica é observada há séculos em Júpiter?",
+    "a": [
+      "Oval BA",
+      "Grande Mancha Vermelha",
+      "Região polar norte",
+      "Faixas equatoriais"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Grande Mancha Vermelha."
+  },
+  {
+    "id": "v24_ast_025",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual é a principal fonte de energia do Sol?",
+    "a": [
+      "Fissão nuclear",
+      "Fusão nuclear",
+      "Radiação térmica",
+      "Convecção"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Fusão nuclear."
+  },
+  {
+    "id": "v24_ast_026",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual elemento é convertido em hélio no núcleo solar?",
+    "a": [
+      "Carbono",
+      "Hidrogênio",
+      "Hélio",
+      "Oxigênio"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Hidrogênio."
+  },
+  {
+    "id": "v24_ast_027",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Como se chama a camada externa e rarefeita da atmosfera solar?",
+    "a": [
+      "Cromosfera",
+      "Coroa",
+      "Fotosfera",
+      "Região de transição"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Coroa."
+  },
+  {
+    "id": "v24_ast_028",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Auroras polares são causadas principalmente por partículas carregadas provenientes de qual fonte?",
+    "a": [
+      "Radiação ultravioleta refletida pela superfície lunar",
+      "Partículas energéticas aprisionadas nos cinturões de radiação de Júpiter",
+      "Emissão de partículas do cinturão de asteroides",
+      "Vento solar"
+    ],
+    "correct": 3,
+    "explanation": "Partículas carregadas do vento solar interagem com a magnetosfera e a atmosfera superior, produzindo as auroras."
+  },
+  {
+    "id": "v24_ast_029",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Para que direção aponta a cauda de um cometa?",
+    "a": [
+      "Longe do Sol",
+      "Em direção ao Sol",
+      "Perpendicular ao plano orbital",
+      "Na direção do movimento orbital"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Longe do Sol."
+  },
+  {
+    "id": "v24_ast_030",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Entre quais planetas fica o cinturão principal de asteroides?",
+    "a": [
+      "Saturno",
+      "Mercúrio",
+      "Marte e Júpiter",
+      "Júpiter"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Marte e Júpiter."
+  },
+  {
+    "id": "v24_ast_031",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Além da órbita de qual planeta se localiza o cinturão de Kuiper?",
+    "a": [
+      "Urano",
+      "Netuno",
+      "Saturno",
+      "Terra"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Netuno."
+  },
+  {
+    "id": "v24_ast_032",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Que região hipotética, situada muito além de Netuno, é considerada reservatório de cometas de longo período?",
+    "a": [
+      "Cinturão de Kuiper",
+      "Cinturão principal de asteroides",
+      "Nuvem de Oort",
+      "Heliosfera"
+    ],
+    "correct": 2,
+    "explanation": "A Nuvem de Oort é uma região hipotética distante que pode abrigar corpos gelados de longo período."
+  },
+  {
+    "id": "v24_ast_033",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Como se chama o fragmento espacial que atinge o solo?",
+    "a": [
+      "Cometa",
+      "Meteorito",
+      "Meteoro",
+      "Meteoroide"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Meteorito."
+  },
+  {
+    "id": "v24_ast_034",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual chuva de meteoros está associada ao cometa Swift-Tuttle?",
+    "a": [
+      "Geminídeas",
+      "Perseidas",
+      "Quadrântidas",
+      "Leônidas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Perseidas."
+  },
+  {
+    "id": "v24_ast_035",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual constelação contém as Três Marias?",
+    "a": [
+      "Órion",
+      "Touro",
+      "Cão Maior",
+      "Gêmeos"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Órion."
+  },
+  {
+    "id": "v24_ast_036",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual estrela indica aproximadamente o norte celeste?",
+    "a": [
+      "Polaris",
+      "Canopus",
+      "Altair",
+      "Antares"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Polaris."
+  },
+  {
+    "id": "v24_ast_037",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual é a estrela mais brilhante do céu noturno terrestre?",
+    "a": [
+      "Rigel",
+      "Altair",
+      "Sírius",
+      "Polaris"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Sírius."
+  },
+  {
+    "id": "v24_ast_038",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Betelgeuse é classificada como que tipo de estrela?",
+    "a": [
+      "Gigante vermelha",
+      "Supergigante vermelha",
+      "Supergigante azul",
+      "Estrela de nêutrons"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Supergigante vermelha."
+  },
+  {
+    "id": "v24_ast_039",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual estrela é a mais próxima do Sol?",
+    "a": [
+      "Canopus",
+      "Proxima Centauri",
+      "Betelgeuse",
+      "Polaris"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Proxima Centauri."
+  },
+  {
+    "id": "v24_ast_040",
+    "difficulty": "dificil",
+    "category": "Astronomia",
+    "q": "Qual galáxia espiral é uma grande vizinha da Via Láctea?",
+    "a": [
+      "Galáxia do Triângulo",
+      "Galáxia do Sombrero",
+      "Via Láctea",
+      "Andrômeda"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Andrômeda."
+  },
+  {
+    "id": "v24_ast_041",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual é a classificação morfológica da Via Láctea?",
+    "a": [
+      "Irregular",
+      "Espiral não barrada",
+      "Espiral barrada",
+      "Elíptica"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Espiral barrada."
+  },
+  {
+    "id": "v24_ast_042",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "O desvio para o vermelho de galáxias distantes indica o quê?",
+    "a": [
+      "Rotação diferencial das galáxias",
+      "Contração gravitacional local",
+      "Movimento orbital das estrelas em torno do centro galáctico",
+      "Expansão do Universo"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Expansão do Universo."
+  },
+  {
+    "id": "v24_ast_043",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "A radiação cósmica de fundo é evidência de qual modelo cosmológico?",
+    "a": [
+      "Big Bang",
+      "Modelo inflacionário",
+      "Modelo do estado estacionário",
+      "Modelo cíclico"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Big Bang."
+  },
+  {
+    "id": "v24_ast_044",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Em uma curva de velocidade radial, que evidência periódica pode indicar a presença de um planeta não observado diretamente?",
+    "a": [
+      "Queda periódica do brilho causada pela passagem do planeta diante da estrela",
+      "Imagem direta do planeta separada visualmente da estrela",
+      "Variação Doppler causada pelo movimento reflexo da estrela",
+      "Deslocamento angular periódico da posição aparente da estrela"
+    ],
+    "correct": 2,
+    "explanation": "A gravidade do planeta faz a estrela oscilar em torno do centro de massa; essa oscilação pode ser medida pelo efeito Doppler."
+  },
+  {
+    "id": "v24_ast_045",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Por que a posição de um planeta na zona habitável não garante que ele tenha água líquida na superfície?",
+    "a": [
+      "A excentricidade orbital, isoladamente, determina a presença permanente de oceanos superficiais",
+      "A existência de água líquida depende de um campo magnético com intensidade igual à terrestre",
+      "A zona depende apenas da distância; atmosfera, pressão e composição também controlam a temperatura",
+      "A presença de uma lua grande é condição necessária para manter água líquida na superfície"
+    ],
+    "correct": 2,
+    "explanation": "A zona habitável é uma estimativa baseada no fluxo de energia recebido; condições atmosféricas e geológicas também são decisivas."
+  },
+  {
+    "id": "v24_ast_046",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "No método de trânsito, qual observação permite estimar aproximadamente o raio de um exoplaneta em relação ao raio da estrela?",
+    "a": [
+      "A amplitude da variação Doppler da estrela hospedeira",
+      "A profundidade da queda de brilho durante o trânsito",
+      "A variação do tempo de chegada de pulsos de uma estrela de nêutrons",
+      "A separação angular entre o planeta e a estrela em imagens diretas"
+    ],
+    "correct": 1,
+    "explanation": "A profundidade do trânsito está relacionada à razão entre as áreas aparentes do planeta e da estrela."
+  },
+  {
+    "id": "v24_ast_047",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual técnica detecta exoplanetas pela oscilação da estrela?",
+    "a": [
+      "Velocidade radial",
+      "Imageamento direto",
+      "Método de trânsito",
+      "Astrometria"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Velocidade radial."
+  },
+  {
+    "id": "v24_ast_048",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "O que pode ampliar a imagem de uma galáxia por gravidade?",
+    "a": [
+      "Microlente causada por um objeto compacto",
+      "Lente gravitacional",
+      "Efeito Doppler",
+      "Desvio para o vermelho cosmológico"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Lente gravitacional."
+  },
+  {
+    "id": "v24_ast_049",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual observação em aglomerados de galáxias fornece evidência gravitacional de massa não luminosa?",
+    "a": [
+      "Variação da luminosidade de estrelas causada por manchas superficiais",
+      "Emissão de raios X explicada integralmente pela matéria estelar observada",
+      "Distribuição de poeira interestelar inferida por linhas de absorção",
+      "Velocidades orbitais e lentes gravitacionais incompatíveis com a matéria visível"
+    ],
+    "correct": 3,
+    "explanation": "A dinâmica dos aglomerados e a lente gravitacional indicam mais massa do que a matéria luminosa explica."
+  },
+  {
+    "id": "v24_ast_050",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "No modelo cosmológico padrão, qual grandeza observacional sustenta a aceleração da expansão cósmica?",
+    "a": [
+      "A relação distância–desvio para o vermelho de supernovas do tipo Ia",
+      "A medição da velocidade de rotação dos planetas gigantes",
+      "A distribuição de crateras de impacto em superfícies planetárias",
+      "A abundância de elementos pesados em estrelas jovens"
+    ],
+    "correct": 0,
+    "explanation": "Supernovas do tipo Ia funcionam como velas padrão e revelaram uma expansão cósmica acelerada."
+  },
+  {
+    "id": "v24_ast_051",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual objeto extremamente denso resta após certas supernovas?",
+    "a": [
+      "Estrela de nêutrons",
+      "Limite de Chandrasekhar",
+      "Disco de acreção",
+      "Raio de Schwarzschild"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Estrela de nêutrons."
+  },
+  {
+    "id": "v24_ast_052",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama uma estrela de nêutrons que emite pulsos regulares?",
+    "a": [
+      "Anã branca pulsante",
+      "Magnetar",
+      "Pulsar",
+      "Estrela variável pulsante"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Pulsar."
+  },
+  {
+    "id": "v24_ast_053",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual explosão marca o fim de certas estrelas?",
+    "a": [
+      "Nova",
+      "Erupção de uma estrela variável",
+      "Supernova",
+      "Nebulosa planetária"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Supernova."
+  },
+  {
+    "id": "v24_ast_054",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual é o remanescente compacto de uma estrela semelhante ao Sol?",
+    "a": [
+      "Buraco negro estelar",
+      "Anã marrom",
+      "Anã branca",
+      "Estrela de nêutrons"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Anã branca."
+  },
+  {
+    "id": "v24_ast_055",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual limite descreve a massa máxima típica de uma anã branca estável?",
+    "a": [
+      "Limite de Chandrasekhar",
+      "Buracos negros supermassivos",
+      "Raio de Schwarzschild",
+      "Estrela de nêutrons"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Limite de Chandrasekhar."
+  },
+  {
+    "id": "v24_ast_056",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama o raio a partir do qual nem a luz escapa de um buraco negro?",
+    "a": [
+      "Limite de Chandrasekhar",
+      "Disco de acreção",
+      "Raio de Schwarzschild",
+      "Estrela de nêutrons"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Raio de Schwarzschild."
+  },
+  {
+    "id": "v24_ast_057",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama a estrutura de gás quente que orbita um buraco negro?",
+    "a": [
+      "Estrela de nêutrons",
+      "Buraco negro",
+      "Raio de Schwarzschild",
+      "Disco de acreção"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Disco de acreção."
+  },
+  {
+    "id": "v24_ast_058",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Quasares são alimentados por matéria em torno de quê?",
+    "a": [
+      "Buracos negros supermassivos",
+      "Estrelas de nêutrons",
+      "Estrelas de sequência principal",
+      "Anãs brancas"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Buracos negros supermassivos."
+  },
+  {
+    "id": "v24_ast_059",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual unidade de distância corresponde a aproximadamente 3,26 anos-luz?",
+    "a": [
+      "Ano-luz",
+      "Quilômetro",
+      "Parsec",
+      "Segundo-luz"
+    ],
+    "correct": 2,
+    "explanation": "Um parsec equivale a aproximadamente 3,26 anos-luz."
+  },
+  {
+    "id": "v24_ast_060",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual é o valor exato da unidade astronômica definido pela União Astronômica Internacional?",
+    "a": [
+      "Quilômetro",
+      "149.597.870.700 metros",
+      "Segundo-luz",
+      "Unidade astronômica"
+    ],
+    "correct": 1,
+    "explanation": "A unidade astronômica foi definida exatamente como 149.597.870.700 metros."
+  },
+  {
+    "id": "v24_ast_061",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama o alinhamento em que dia e noite têm duração semelhante?",
+    "a": [
+      "Precessão",
+      "Solstício",
+      "Ocultação",
+      "Equinócio"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Equinócio."
+  },
+  {
+    "id": "v24_ast_062",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama o instante de maior afastamento aparente do Sol em declinação?",
+    "a": [
+      "Periélio",
+      "Equinócio",
+      "Afélio",
+      "Solstício"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Solstício."
+  },
+  {
+    "id": "v24_ast_063",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Em um eclipse lunar total, qual sequência de alinhamento ocorre?",
+    "a": [
+      "Lua–Terra–Sol, com a Terra projetando sombra no Sol",
+      "Sol–Lua–Terra, com a Lua entre o Sol e a Terra",
+      "Terra–Sol–Lua, com a Terra fora do plano orbital",
+      "Sol–Terra–Lua, com a Lua atravessando a umbra terrestre"
+    ],
+    "correct": 3,
+    "explanation": "No eclipse lunar, a Terra fica entre o Sol e a Lua e sua sombra alcança a Lua."
+  },
+  {
+    "id": "v24_ast_064",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Por que um eclipse solar total só pode ser observado em uma faixa relativamente estreita da superfície terrestre?",
+    "a": [
+      "A órbita da Terra bloqueia a luz solar em um único meridiano",
+      "A sombra do Sol é desviada pelo campo magnético terrestre",
+      "A umbra da Lua atinge apenas uma região limitada da Terra",
+      "A penumbra da Terra cobre somente regiões equatoriais"
+    ],
+    "correct": 2,
+    "explanation": "A umbra lunar é estreita e percorre uma faixa limitada da superfície terrestre."
+  },
+  {
+    "id": "v24_ast_065",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "As marés terrestres são influenciadas principalmente pela gravidade de quais corpos?",
+    "a": [
+      "Lua e Júpiter",
+      "Sol e Vênus",
+      "Terra e Lua",
+      "Lua e Sol"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Lua e Sol."
+  },
+  {
+    "id": "v24_ast_066",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "As fases da Lua dependem da geometria entre quais três corpos?",
+    "a": [
+      "Júpiter, Io e Europa",
+      "Sol, Terra e Vênus",
+      "Sol, Terra e Lua",
+      "Terra, Lua e Marte"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Sol, Terra e Lua."
+  },
+  {
+    "id": "v24_ast_067",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama o estado em que o período de rotação lunar é igual ao período de sua órbita ao redor da Terra?",
+    "a": [
+      "Precessão axial",
+      "Rotação retrógrada",
+      "Rotação síncrona",
+      "Ressonância orbital 2:1"
+    ],
+    "correct": 2,
+    "explanation": "A Lua mantém aproximadamente a mesma face voltada para a Terra porque seu período de rotação é igual ao período orbital."
+  },
+  {
+    "id": "v24_ast_068",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual limite define a distância em que forças de maré podem romper um satélite?",
+    "a": [
+      "Limite de Chandrasekhar",
+      "Raio de Schwarzschild",
+      "Limite de Eddington",
+      "Limite de Roche"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Limite de Roche."
+  },
+  {
+    "id": "v24_ast_069",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como são chamados pontos de equilíbrio em um sistema orbital de dois corpos?",
+    "a": [
+      "Pontos de Lagrange",
+      "Pontos de colocalização orbital",
+      "Pontos de ressonância gravitacional",
+      "Pontos de equilíbrio de Euler"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Pontos de Lagrange."
+  },
+  {
+    "id": "v24_ast_070",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Como se chama o ponto em torno do qual dois corpos orbitam mutuamente?",
+    "a": [
+      "Centro geométrico da órbita",
+      "Baricentro",
+      "Centro de massa do corpo maior",
+      "Foco principal da elipse orbital"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Baricentro."
+  },
+  {
+    "id": "v24_ast_071",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Segundo a primeira lei de Kepler, qual é a forma das órbitas planetárias em torno do Sol?",
+    "a": [
+      "Circunferências",
+      "Parábolas",
+      "Elipses",
+      "Hipérboles"
+    ],
+    "correct": 2,
+    "explanation": "A primeira lei de Kepler afirma que os planetas percorrem órbitas elípticas, com o Sol em um dos focos."
+  },
+  {
+    "id": "v24_ast_072",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "A segunda lei de Kepler afirma que o raio vetor varre áreas quê?",
+    "a": [
+      "Maiores perto do periélio e menores perto do afélio",
+      "Iguais em tempos iguais",
+      "Proporcionais ao quadrado da distância orbital",
+      "Constantes apenas para órbitas circulares"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Iguais em tempos iguais."
+  },
+  {
+    "id": "v24_ast_073",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "A terceira lei de Kepler relaciona o quadrado do período orbital ao cubo de qual parâmetro?",
+    "a": [
+      "Excentricidade orbital",
+      "Diâmetro aparente do planeta",
+      "Semieixo maior da órbita",
+      "Inclinação do plano orbital"
+    ],
+    "correct": 2,
+    "explanation": "A terceira lei relaciona o quadrado do período orbital ao cubo do semieixo maior da órbita."
+  },
+  {
+    "id": "v24_ast_074",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "O efeito Doppler altera frequência observada devido a quê?",
+    "a": [
+      "Movimento relativo",
+      "Variação da intensidade gravitacional",
+      "Alteração da temperatura do meio de propagação",
+      "Mudança na composição química da fonte"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Movimento relativo."
+  },
+  {
+    "id": "v24_ast_075",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Raios cósmicos são principalmente partículas de alta quê?",
+    "a": [
+      "Energia",
+      "Carga elétrica",
+      "Temperatura",
+      "Massa"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Energia."
+  },
+  {
+    "id": "v24_ast_076",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual partícula quase não interage com a matéria?",
+    "a": [
+      "Elétron",
+      "Próton",
+      "Neutrino",
+      "Fóton"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Neutrino."
+  },
+  {
+    "id": "v24_ast_077",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual planeta tem a maior velocidade de rotação entre os planetas?",
+    "a": [
+      "Saturno",
+      "Netuno",
+      "Mercúrio",
+      "Júpiter"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Júpiter."
+  },
+  {
+    "id": "v24_ast_078",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual planeta tem o dia sideral mais longo?",
+    "a": [
+      "Vênus",
+      "Marte",
+      "Terra",
+      "Urano"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Vênus."
+  },
+  {
+    "id": "v24_ast_079",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual lua de Saturno possui lagos de metano e etano?",
+    "a": [
+      "Fobos",
+      "Io",
+      "Titã",
+      "Lua"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Titã."
+  },
+  {
+    "id": "v24_ast_080",
+    "difficulty": "genio",
+    "category": "Astronomia",
+    "q": "Qual lua de Júpiter apresenta fortes evidências de oceano subterrâneo?",
+    "a": [
+      "Calisto",
+      "Europa",
+      "Tritão",
+      "Deimos"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Europa."
+  },
+  {
+    "id": "v24_cin_001",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu o filme Cidadão Kane?",
+    "a": [
+      "Ridley Scott",
+      "Greta Gerwig",
+      "Peter Jackson",
+      "Orson Welles"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Orson Welles."
+  },
+  {
+    "id": "v24_cin_002",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme sul-coreano venceu o Oscar de melhor filme em 2020?",
+    "a": [
+      "Whiplash",
+      "A Origem",
+      "Parasita",
+      "Oppenheimer"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Parasita."
+  },
+  {
+    "id": "v24_cin_003",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu a trilogia O Senhor dos Anéis?",
+    "a": [
+      "George Lucas",
+      "James Cameron",
+      "Peter Jackson",
+      "Ridley Scott"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Peter Jackson."
+  },
+  {
+    "id": "v24_cin_004",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz interpretou Clarice Starling em O Silêncio dos Inocentes?",
+    "a": [
+      "Frances McDormand",
+      "Meryl Streep",
+      "Cate Blanchett",
+      "Jodie Foster"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Jodie Foster."
+  },
+  {
+    "id": "v24_cin_005",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem compôs a trilha principal de Star Wars?",
+    "a": [
+      "John Williams",
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Howard Shore"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é John Williams."
+  },
+  {
+    "id": "v24_cin_006",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual inovação técnica de Toy Story (1995) marcou sua importância na história da animação?",
+    "a": [
+      "Foi o primeiro longa-metragem totalmente realizado com animação por computação gráfica",
+      "Foi o primeiro longa animado produzido fora dos Estados Unidos",
+      "Foi o primeiro filme a combinar animação tradicional e stop-motion",
+      "Foi o primeiro longa de animação a utilizar captura de movimento facial"
+    ],
+    "correct": 0,
+    "explanation": "Toy Story é reconhecido como o primeiro longa-metragem inteiramente realizado em animação por computador."
+  },
+  {
+    "id": "v24_cin_007",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual foi a principal inovação de Branca de Neve e os Sete Anões para o cinema de animação?",
+    "a": [
+      "Foi o primeiro filme a utilizar som sincronizado",
+      "Inaugurou a animação tridimensional por computador",
+      "Consolidou comercialmente o longa-metragem de animação narrativa em escala industrial",
+      "Introduziu pela primeira vez personagens desenhados à mão"
+    ],
+    "correct": 2,
+    "explanation": "Lançado em 1937, foi o primeiro longa animado de grande sucesso comercial da Disney."
+  },
+  {
+    "id": "v24_cin_008",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu Pulp Fiction?",
+    "a": [
+      "Stanley Kubrick",
+      "Guillermo del Toro",
+      "Quentin Tarantino",
+      "Fernando Meirelles"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Quentin Tarantino."
+  },
+  {
+    "id": "v24_cin_009",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual abordagem de atuação tornou a interpretação de Heath Ledger como Coringa especialmente reconhecida?",
+    "a": [
+      "Uma composição realista que evita alterações vocais e expressivas",
+      "Uma composição imprevisível, com voz, gestos e presença física deliberadamente instáveis",
+      "Uma atuação cômica baseada em improvisação física e ritmo acelerado",
+      "Uma interpretação contida, marcada por gestos mínimos e dicção uniforme"
+    ],
+    "correct": 1,
+    "explanation": "Ledger construiu uma interpretação de forte presença física, vocal e psicológica."
+  },
+  {
+    "id": "v24_cin_010",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual cineasta dirigiu 2001: Uma Odisseia no Espaço?",
+    "a": [
+      "Hayao Miyazaki",
+      "Akira Kurosawa",
+      "Damien Chazelle",
+      "Stanley Kubrick"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Stanley Kubrick."
+  },
+  {
+    "id": "v24_cin_011",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme venceu a Palma de Ouro do Festival de Cannes em 2019?",
+    "a": [
+      "Oppenheimer",
+      "Parasita",
+      "A Origem",
+      "Whiplash"
+    ],
+    "correct": 1,
+    "explanation": "Parasita, dirigido por Bong Joon-ho, venceu a Palma de Ouro em 2019."
+  },
+  {
+    "id": "v24_cin_012",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu Cidade de Deus?",
+    "a": [
+      "Fernando Meirelles",
+      "Francis Ford Coppola",
+      "Quentin Tarantino",
+      "Guillermo del Toro"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Fernando Meirelles."
+  },
+  {
+    "id": "v24_cin_013",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz protagoniza Cisne Negro?",
+    "a": [
+      "Sandra Bullock",
+      "Frances McDormand",
+      "Cate Blanchett",
+      "Natalie Portman"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Natalie Portman."
+  },
+  {
+    "id": "v24_cin_014",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpreta o personagem-título em Forrest Gump?",
+    "a": [
+      "Willem Dafoe",
+      "Rutger Hauer",
+      "Tom Hanks",
+      "Pedro Pascal"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Tom Hanks."
+  },
+  {
+    "id": "v24_cin_015",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Por que Homem de Ferro (2008) é considerado o ponto de partida do Universo Cinematográfico Marvel?",
+    "a": [
+      "Apresentou uma narrativa independente, sem conexão com outros filmes do estúdio",
+      "Estabeleceu a continuidade compartilhada e a cena pós-créditos que prepara Os Vingadores",
+      "Foi lançado após Os Vingadores e funciona como epílogo da equipe",
+      "Introduziu pela primeira vez o personagem Capitão América no cinema"
+    ],
+    "correct": 1,
+    "explanation": "O filme iniciou a continuidade compartilhada do MCU e sua cena pós-créditos apontou para a equipe."
+  },
+  {
+    "id": "v24_cin_016",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu O Poderoso Chefão?",
+    "a": [
+      "Fernando Meirelles",
+      "Francis Ford Coppola",
+      "Guillermo del Toro",
+      "Quentin Tarantino"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Francis Ford Coppola."
+  },
+  {
+    "id": "v24_cin_017",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpretou Vito Corleone no primeiro O Poderoso Chefão?",
+    "a": [
+      "Cillian Murphy",
+      "Pedro Pascal",
+      "Willem Dafoe",
+      "Marlon Brando"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Marlon Brando."
+  },
+  {
+    "id": "v24_cin_018",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual diretora comandou Barbie (2023)?",
+    "a": [
+      "Orson Welles",
+      "Peter Jackson",
+      "Greta Gerwig",
+      "Ridley Scott"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Greta Gerwig."
+  },
+  {
+    "id": "v24_cin_019",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Em Matrix (1999), qual conceito filosófico é central à revelação feita a Neo?",
+    "a": [
+      "A memória humana é transmitida geneticamente entre gerações",
+      "A identidade depende exclusivamente da posição social",
+      "A experiência percebida pode ser uma simulação que oculta a realidade",
+      "O tempo físico pode ser revertido por escolhas individuais"
+    ],
+    "correct": 2,
+    "explanation": "A narrativa questiona a realidade percebida ao revelar uma simulação controlada por máquinas."
+  },
+  {
+    "id": "v24_cin_020",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem interpreta Neo na franquia Matrix?",
+    "a": [
+      "Pedro Pascal",
+      "Willem Dafoe",
+      "Rutger Hauer",
+      "Keanu Reeves"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Keanu Reeves."
+  },
+  {
+    "id": "v24_cin_021",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série acompanha Walter White?",
+    "a": [
+      "The Sopranos",
+      "Stranger Things",
+      "Succession",
+      "Breaking Bad"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Breaking Bad."
+  },
+  {
+    "id": "v24_cin_022",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Em qual cidade se passa a maior parte de The Wire?",
+    "a": [
+      "Filadélfia",
+      "Baltimore",
+      "Detroit",
+      "Chicago"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Baltimore."
+  },
+  {
+    "id": "v24_cin_023",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série tem o reino fictício de Westeros?",
+    "a": [
+      "Game of Thrones",
+      "The Sopranos",
+      "Stranger Things",
+      "Breaking Bad"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Game of Thrones."
+  },
+  {
+    "id": "v24_cin_024",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem criou a série The Sopranos?",
+    "a": [
+      "Matthew Weiner",
+      "David Chase",
+      "Vince Gilligan",
+      "David Simon"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é David Chase."
+  },
+  {
+    "id": "v24_cin_025",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série apresenta o laboratório de Hawkins?",
+    "a": [
+      "Succession",
+      "Stranger Things",
+      "Breaking Bad",
+      "The Sopranos"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Stranger Things."
+  },
+  {
+    "id": "v24_cin_026",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual personagem é conhecido como Baby Yoda?",
+    "a": [
+      "Grogu",
+      "Shrek",
+      "Batman",
+      "Mario"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Grogu."
+  },
+  {
+    "id": "v24_cin_027",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual franquia tem a escola Hogwarts?",
+    "a": [
+      "As Crônicas de Nárnia",
+      "Percy Jackson",
+      "O Senhor dos Anéis",
+      "Harry Potter"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Harry Potter."
+  },
+  {
+    "id": "v24_cin_028",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem escreveu os livros de Harry Potter?",
+    "a": [
+      "Suzanne Collins",
+      "Rick Riordan",
+      "Philip Pullman",
+      "J. K. Rowling"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é J. K. Rowling."
+  },
+  {
+    "id": "v24_cin_029",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpretou Aragorn nos filmes de Peter Jackson?",
+    "a": [
+      "Marlon Brando",
+      "Joaquin Phoenix",
+      "Viggo Mortensen",
+      "Cillian Murphy"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Viggo Mortensen."
+  },
+  {
+    "id": "v24_cin_030",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual personagem da Marvel é alter ego de T'Challa?",
+    "a": [
+      "Darth Vader",
+      "Pantera Negra",
+      "Frodo Bolseiro",
+      "Jack Sparrow"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Pantera Negra."
+  },
+  {
+    "id": "v24_cin_031",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz interpretou Hermione nos filmes de Harry Potter?",
+    "a": [
+      "Emma Stone",
+      "Emma Watson",
+      "Jodie Foster",
+      "Bella Ramsey"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Emma Watson."
+  },
+  {
+    "id": "v24_cin_032",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem interpretou Jack Sparrow no cinema?",
+    "a": [
+      "Johnny Depp",
+      "Willem Dafoe",
+      "Rutger Hauer",
+      "Pedro Pascal"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Johnny Depp."
+  },
+  {
+    "id": "v24_cin_033",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme de animação tem a família Parr?",
+    "a": [
+      "Pulp Fiction",
+      "Cidadão Kane",
+      "Os Incríveis",
+      "Blade Runner"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Os Incríveis."
+  },
+  {
+    "id": "v24_cin_034",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual estúdio lançou Shrek?",
+    "a": [
+      "Studio Ghibli",
+      "Walt Disney Animation Studios",
+      "DreamWorks Animation",
+      "Sony Pictures Animation"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é DreamWorks Animation."
+  },
+  {
+    "id": "v24_cin_035",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual é o nome do ogro protagonista da franquia de animação da DreamWorks?",
+    "a": [
+      "Batman",
+      "Grogu",
+      "Mario",
+      "Shrek"
+    ],
+    "correct": 3,
+    "explanation": "Shrek é o ogro protagonista dos filmes da franquia."
+  },
+  {
+    "id": "v24_cin_036",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual diretor é conhecido pela trilogia das cores?",
+    "a": [
+      "Guillermo del Toro",
+      "Krzysztof Kieślowski",
+      "Fernando Meirelles",
+      "Francis Ford Coppola"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Krzysztof Kieślowski."
+  },
+  {
+    "id": "v24_cin_037",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu A Viagem de Chihiro?",
+    "a": [
+      "Hayao Miyazaki",
+      "Akira Kurosawa",
+      "Peter Jackson",
+      "Damien Chazelle"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Hayao Miyazaki."
+  },
+  {
+    "id": "v24_cin_038",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual estúdio japonês produziu Meu Amigo Totoro?",
+    "a": [
+      "Studio Ghibli",
+      "DreamWorks Animation",
+      "Laika",
+      "Pixar"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Studio Ghibli."
+  },
+  {
+    "id": "v24_cin_039",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz protagoniza a série Fleabag?",
+    "a": [
+      "Natalie Portman",
+      "Frances McDormand",
+      "Cate Blanchett",
+      "Phoebe Waller-Bridge"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Phoebe Waller-Bridge."
+  },
+  {
+    "id": "v24_cin_040",
+    "difficulty": "dificil",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série acompanha a família Roy?",
+    "a": [
+      "Westworld",
+      "The Crown",
+      "The Wire",
+      "Succession"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Succession."
+  },
+  {
+    "id": "v24_cin_041",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem criou a série Lost junto de Jeffrey Lieber e Damon Lindelof?",
+    "a": [
+      "David Chase",
+      "Matt Groening",
+      "J. J. Abrams",
+      "Vince Gilligan"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é J. J. Abrams."
+  },
+  {
+    "id": "v24_cin_042",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série tem o personagem Don Draper?",
+    "a": [
+      "Fleabag",
+      "Mad Men",
+      "The Wire",
+      "The Crown"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Mad Men."
+  },
+  {
+    "id": "v24_cin_043",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpreta Sherlock na série da BBC de 2010?",
+    "a": [
+      "Benedict Cumberbatch",
+      "Joaquin Phoenix",
+      "Leonardo DiCaprio",
+      "Cillian Murphy"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Benedict Cumberbatch."
+  },
+  {
+    "id": "v24_cin_044",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série derivada acompanha Saul Goodman?",
+    "a": [
+      "Better Call Saul",
+      "Stranger Things",
+      "Breaking Bad",
+      "The Sopranos"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Better Call Saul."
+  },
+  {
+    "id": "v24_cin_045",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual série apresenta o parque Westworld?",
+    "a": [
+      "Succession",
+      "The Wire",
+      "Westworld",
+      "The Crown"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Westworld."
+  },
+  {
+    "id": "v24_cin_046",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme de Akira Kurosawa inspirou Os Sete Magníficos?",
+    "a": [
+      "O Mágico de Oz",
+      "O Poderoso Chefão",
+      "Cidade de Deus",
+      "Os Sete Samurais"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Os Sete Samurais."
+  },
+  {
+    "id": "v24_cin_047",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu Rashomon?",
+    "a": [
+      "Damien Chazelle",
+      "Peter Jackson",
+      "Akira Kurosawa",
+      "Hayao Miyazaki"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Akira Kurosawa."
+  },
+  {
+    "id": "v24_cin_048",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual diretor brasileiro realizou O Pagador de Promessas?",
+    "a": [
+      "Hayao Miyazaki",
+      "Anselmo Duarte",
+      "Peter Jackson",
+      "Akira Kurosawa"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Anselmo Duarte."
+  },
+  {
+    "id": "v24_cin_049",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme brasileiro foi indicado ao Oscar de melhor filme em 2025?",
+    "a": [
+      "O Poderoso Chefão",
+      "Ainda Estou Aqui",
+      "Os Sete Samurais",
+      "O Mágico de Oz"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Ainda Estou Aqui."
+  },
+  {
+    "id": "v24_cin_050",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu Ainda Estou Aqui?",
+    "a": [
+      "Ridley Scott",
+      "Greta Gerwig",
+      "Walter Salles",
+      "Peter Jackson"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Walter Salles."
+  },
+  {
+    "id": "v24_cin_051",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz interpreta Ellie na série The Last of Us?",
+    "a": [
+      "Bella Ramsey",
+      "Jodie Foster",
+      "Emma Stone",
+      "Meryl Streep"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Bella Ramsey."
+  },
+  {
+    "id": "v24_cin_052",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpreta Joel na série The Last of Us?",
+    "a": [
+      "Keanu Reeves",
+      "Willem Dafoe",
+      "Rutger Hauer",
+      "Pedro Pascal"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Pedro Pascal."
+  },
+  {
+    "id": "v24_cin_053",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual videogame originou a série The Last of Us?",
+    "a": [
+      "God of War",
+      "Days Gone",
+      "Uncharted",
+      "The Last of Us"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é The Last of Us."
+  },
+  {
+    "id": "v24_cin_054",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual franquia apresenta o planeta Arrakis?",
+    "a": [
+      "Duna",
+      "Mario",
+      "Grogu",
+      "Neo"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Duna."
+  },
+  {
+    "id": "v24_cin_055",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem escreveu o romance Duna?",
+    "a": [
+      "Isaac Asimov",
+      "Frank Herbert",
+      "Arthur C. Clarke",
+      "Ursula K. Le Guin"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Frank Herbert."
+  },
+  {
+    "id": "v24_cin_056",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual cineasta dirigiu Blade Runner?",
+    "a": [
+      "Orson Welles",
+      "Ridley Scott",
+      "Peter Jackson",
+      "Greta Gerwig"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Ridley Scott."
+  },
+  {
+    "id": "v24_cin_057",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu Alien, o Oitavo Passageiro?",
+    "a": [
+      "Orson Welles",
+      "Ridley Scott",
+      "Greta Gerwig",
+      "Peter Jackson"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Ridley Scott."
+  },
+  {
+    "id": "v24_cin_058",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpretou o replicante Roy Batty?",
+    "a": [
+      "Keanu Reeves",
+      "Willem Dafoe",
+      "Pedro Pascal",
+      "Rutger Hauer"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Rutger Hauer."
+  },
+  {
+    "id": "v24_cin_059",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme de Christopher Nolan apresenta o conceito de sonho dentro de sonho?",
+    "a": [
+      "Oppenheimer",
+      "Whiplash",
+      "A Origem",
+      "Parasita"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é A Origem."
+  },
+  {
+    "id": "v24_cin_060",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem interpretou Oppenheimer no filme de 2023?",
+    "a": [
+      "Cillian Murphy",
+      "Joaquin Phoenix",
+      "Rutger Hauer",
+      "Marlon Brando"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Cillian Murphy."
+  },
+  {
+    "id": "v24_cin_061",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual filme venceu o Oscar de melhor filme em 2024?",
+    "a": [
+      "Cidadão Kane",
+      "Pulp Fiction",
+      "Blade Runner",
+      "Oppenheimer"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Oppenheimer."
+  },
+  {
+    "id": "v24_cin_062",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual diretor realizou A Forma da Água?",
+    "a": [
+      "Francis Ford Coppola",
+      "Quentin Tarantino",
+      "Guillermo del Toro",
+      "Fernando Meirelles"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Guillermo del Toro."
+  },
+  {
+    "id": "v24_cin_063",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz interpretou a protagonista de La La Land?",
+    "a": [
+      "Emma Stone",
+      "Meryl Streep",
+      "Bella Ramsey",
+      "Jodie Foster"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Emma Stone."
+  },
+  {
+    "id": "v24_cin_064",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem dirigiu Whiplash?",
+    "a": [
+      "Akira Kurosawa",
+      "Stanley Kubrick",
+      "Damien Chazelle",
+      "Hayao Miyazaki"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Damien Chazelle."
+  },
+  {
+    "id": "v24_cin_065",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual musical cinematográfico tem a canção Over the Rainbow?",
+    "a": [
+      "Os Sete Samurais",
+      "Ainda Estou Aqui",
+      "Os Incríveis",
+      "O Mágico de Oz"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é O Mágico de Oz."
+  },
+  {
+    "id": "v24_cin_066",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Na trilogia de Christopher Nolan, qual elemento distingue a abordagem de Bruce Wayne em Batman Begins?",
+    "a": [
+      "A descoberta de poderes sobrenaturais herdados",
+      "A construção de uma identidade simbólica baseada no medo",
+      "A substituição permanente do uniforme por tecnologia alienígena",
+      "A atuação pública como agente oficial de Gotham"
+    ],
+    "correct": 1,
+    "explanation": "Batman Begins enfatiza a construção deliberada do símbolo do morcego para explorar o medo."
+  },
+  {
+    "id": "v24_cin_067",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual atriz interpretou Mulher-Maravilha no DCEU?",
+    "a": [
+      "Bella Ramsey",
+      "Meryl Streep",
+      "Gal Gadot",
+      "Emma Stone"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Gal Gadot."
+  },
+  {
+    "id": "v24_cin_068",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Nos quadrinhos clássicos, qual princípio moral é associado à origem heroica do Homem-Aranha?",
+    "a": [
+      "A busca por reconhecimento público acima de tudo",
+      "A recusa permanente em interferir em conflitos humanos",
+      "A obrigação de obedecer a uma autoridade estatal",
+      "A responsabilidade decorrente do uso de suas capacidades"
+    ],
+    "correct": 3,
+    "explanation": "A máxima associada ao personagem relaciona grandes poderes a grandes responsabilidades."
+  },
+  {
+    "id": "v24_cin_069",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual ator interpretou Tony Stark no MCU?",
+    "a": [
+      "Joaquin Phoenix",
+      "Robert Downey Jr.",
+      "Cillian Murphy",
+      "Leonardo DiCaprio"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Robert Downey Jr.."
+  },
+  {
+    "id": "v24_cin_070",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual personagem da Marvel empunha o escudo de vibranium?",
+    "a": [
+      "Jack Sparrow",
+      "Capitão América",
+      "Frodo Bolseiro",
+      "Hermione Granger"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Capitão América."
+  },
+  {
+    "id": "v24_cin_071",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual recurso narrativo de Os Simpsons permite que a série comente diferentes períodos da cultura norte-americana sem envelhecer seus protagonistas?",
+    "a": [
+      "A narrativa antológica, com elenco e protagonistas diferentes a cada episódio",
+      "A progressão em tempo real, sem saltos entre temporadas",
+      "A passagem geracional, com os protagonistas envelhecendo continuamente",
+      "A continuidade elástica, com personagens que mantêm idades aproximadas"
+    ],
+    "correct": 3,
+    "explanation": "A série usa uma cronologia elástica: os personagens permanecem praticamente na mesma faixa etária."
+  },
+  {
+    "id": "v24_cin_072",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem criou a série animada Futurama?",
+    "a": [
+      "Seth MacFarlane",
+      "Genndy Tartakovsky",
+      "Matt Groening",
+      "Trey Parker"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Matt Groening."
+  },
+  {
+    "id": "v24_cin_073",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Em Bob Esponja, qual característica define o contraste cômico recorrente entre Patrick e Lula Molusco?",
+    "a": [
+      "Patrick costuma agir por impulsos simples, enquanto Lula Molusco se mostra cínico e irritadiço",
+      "Patrick narra os episódios como documentário, enquanto Lula Molusco conduz as aventuras.",
+      "Patrick é o gerente do Siri Cascudo, enquanto Lula Molusco trabalha como seu cozinheiro.",
+      "Patrick é apresentado como inventor metódico, enquanto Lula Molusco é atleta profissional."
+    ],
+    "correct": 0,
+    "explanation": "O humor frequentemente contrapõe a ingenuidade de Patrick ao pessimismo de Lula Molusco."
+  },
+  {
+    "id": "v24_cin_074",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Em One Piece, qual é a função narrativa central do sistema de Akuma no Mi?",
+    "a": [
+      "Garantir imortalidade permanente a quem encontra uma fruta lendária.",
+      "Permitir que qualquer usuário controle automaticamente os três tipos de Haki.",
+      "Conceder habilidades extraordinárias, geralmente acompanhadas da incapacidade de nadar",
+      "Escolher por votação o capitão de cada tripulação que navega pela Grand Line."
+    ],
+    "correct": 2,
+    "explanation": "As Akuma no Mi concedem poderes variados, mas seus usuários perdem a capacidade de nadar."
+  },
+  {
+    "id": "v24_cin_075",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Quem criou Dragon Ball?",
+    "a": [
+      "Eiichiro Oda",
+      "Masashi Kishimoto",
+      "Akira Toriyama",
+      "Yoshihiro Togashi"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Akira Toriyama."
+  },
+  {
+    "id": "v24_cin_076",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual anime apresenta os titãs e a ilha Paradis?",
+    "a": [
+      "Stranger Things",
+      "Attack on Titan",
+      "Breaking Bad",
+      "The Sopranos"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Attack on Titan."
+  },
+  {
+    "id": "v24_cin_077",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Na série The Legend of Zelda, qual estrutura recorrente organiza muitos dos jogos principais?",
+    "a": [
+      "A jornada de Link para impedir uma ameaça ligada a Hyrule e à Triforce",
+      "A construção de uma equipe esportiva para disputar campeonatos entre reinos",
+      "A administração de uma cidade futurista por personagens sem ligação com Hyrule",
+      "A simulação de corridas em pistas inspiradas em regiões do mundo real"
+    ],
+    "correct": 0,
+    "explanation": "Vários jogos retomam Hyrule, Link, Zelda, Ganon e a Triforce, embora a cronologia varie."
+  },
+  {
+    "id": "v24_cin_078",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual personagem é mascote principal da Nintendo?",
+    "a": [
+      "Grogu",
+      "Shrek",
+      "Batman",
+      "Mario"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Mario."
+  },
+  {
+    "id": "v24_cin_079",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Na franquia Halo, qual é a identidade militar do personagem conhecido como Master Chief?",
+    "a": [
+      "Um piloto de caça da UNSC conhecido como Noble Six",
+      "John-117, um supersoldado Spartan-II",
+      "Um oficial de inteligência da UNSC sem treinamento de combate",
+      "Um comandante da tropa ODST sem aprimoramentos Spartan"
+    ],
+    "correct": 1,
+    "explanation": "Master Chief é John-117, um supersoldado do programa Spartan-II."
+  },
+  {
+    "id": "v24_cin_080",
+    "difficulty": "genio",
+    "category": "Cinema, Séries e Cultura Pop",
+    "q": "Qual decisão estratégica marcou a entrada da Sony no mercado de consoles com o PlayStation original?",
+    "a": [
+      "Adotar cartuchos proprietários como única mídia",
+      "Priorizar mídia em CD-ROM e apoiar jogos tridimensionais",
+      "Restringir o desenvolvimento a jogos de arcade",
+      "Lançar o console sem suporte a desenvolvedores externos"
+    ],
+    "correct": 1,
+    "explanation": "O PlayStation apostou no CD-ROM, em custos de produção mais flexíveis e em jogos 3D."
+  },
+  {
+    "id": "v24_mit_001",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Na Teogonia de Hesíodo, qual geração divina sucede os Titãs após a Titanomaquia?",
+    "a": [
+      "Os heróis mortais descendentes de Perseu",
+      "Os deuses primordiais anteriores a Cronos",
+      "Os gigantes nascidos de Gaia após a Gigantomaquia",
+      "Os deuses olímpicos liderados por Zeus"
+    ],
+    "correct": 3,
+    "explanation": "Após a derrota dos Titãs, Zeus e os olímpicos consolidam sua ordem divina."
+  },
+  {
+    "id": "v24_mit_002",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Na mitologia grega, qual símbolo é mais diretamente associado a Poseidon?",
+    "a": [
+      "Caduceu",
+      "Lira",
+      "Tridente",
+      "Égide"
+    ],
+    "correct": 2,
+    "explanation": "O tridente é o atributo iconográfico mais conhecido de Poseidon."
+  },
+  {
+    "id": "v24_mit_003",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual atributo de Atena a distingue de Ares na tradição grega?",
+    "a": [
+      "A fertilidade agrícola e a colheita",
+      "A estratégia e a inteligência aplicadas à guerra",
+      "O domínio dos mares e dos terremotos",
+      "A violência impulsiva e o tumulto do combate"
+    ],
+    "correct": 1,
+    "explanation": "Atena é associada à estratégia e à guerra planejada; Ares, ao aspecto brutal do conflito."
+  },
+  {
+    "id": "v24_mit_004",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Na tradição grega, qual função distingue Hades de Tânato?",
+    "a": [
+      "Hades é um titã; Tânato é um dos deuses olímpicos",
+      "Hades governa o mundo dos mortos; Tânato personifica a morte",
+      "Hades representa o sono; Tânato protege os juramentos",
+      "Hades conduz as almas; Tânato governa os mares"
+    ],
+    "correct": 1,
+    "explanation": "Hades é o soberano do submundo; Tânato é a personificação da morte."
+  },
+  {
+    "id": "v24_mit_005",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "No mito do Minotauro, qual recurso Ariadne oferece a Teseu para que ele encontre a saída do labirinto?",
+    "a": [
+      "Um escudo que torna Teseu invisível",
+      "Uma espada oferecida por Atena",
+      "Um mapa do labirinto desenhado por Dédalo",
+      "Um fio que permite refazer o caminho"
+    ],
+    "correct": 3,
+    "explanation": "Ariadne entrega um fio a Teseu para marcar o percurso dentro do labirinto."
+  },
+  {
+    "id": "v24_mit_006",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem matou Medusa na mitologia grega?",
+    "a": [
+      "Teseu",
+      "Héracles",
+      "Belerofonte",
+      "Perseu"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Perseu."
+  },
+  {
+    "id": "v24_mit_007",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual titã roubou o fogo para os humanos?",
+    "a": [
+      "Epimeteu",
+      "Atlas",
+      "Prometeu",
+      "Cronos"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Prometeu."
+  },
+  {
+    "id": "v24_mit_008",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem é a mãe de Aquiles?",
+    "a": [
+      "Clitemnestra",
+      "Leda",
+      "Alcmena",
+      "Tétis"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Tétis."
+  },
+  {
+    "id": "v24_mit_009",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual herói realizou os doze trabalhos?",
+    "a": [
+      "Odisseu",
+      "Perseu",
+      "Héracles",
+      "Aquiles"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Héracles."
+  },
+  {
+    "id": "v24_mit_010",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deus romano corresponde a Ares?",
+    "a": [
+      "Marte",
+      "Vênus",
+      "Ceres",
+      "Plutão"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Marte."
+  },
+  {
+    "id": "v24_mit_011",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deusa romana corresponde a Afrodite?",
+    "a": [
+      "Netuno",
+      "Marte",
+      "Vênus",
+      "Ceres"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Vênus."
+  },
+  {
+    "id": "v24_mit_012",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem é o deus nórdico do trovão?",
+    "a": [
+      "Thor",
+      "Odin",
+      "Tyr",
+      "Loki"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Thor."
+  },
+  {
+    "id": "v24_mit_013",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deus nórdico está associado à sabedoria e guerra?",
+    "a": [
+      "Thor",
+      "Freya",
+      "Odin",
+      "Loki"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Odin."
+  },
+  {
+    "id": "v24_mit_014",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Como se chama a árvore que conecta os mundos nórdicos?",
+    "a": [
+      "Árvore da Vida",
+      "Yggdrasil",
+      "Lótus primordial",
+      "Carvalho de Dodona"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Yggdrasil."
+  },
+  {
+    "id": "v24_mit_015",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual criatura nórdica é o lobo monstruoso destinado a enfrentar Odin?",
+    "a": [
+      "Balder",
+      "Frigg",
+      "Freya",
+      "Fenrir"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Fenrir."
+  },
+  {
+    "id": "v24_mit_016",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deus egípcio tem cabeça de chacal e associa-se à mumificação?",
+    "a": [
+      "Bastet",
+      "Osíris",
+      "Thoth",
+      "Anúbis"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Anúbis."
+  },
+  {
+    "id": "v24_mit_017",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem é o deus egípcio do Sol frequentemente representado em culto heliopolitano?",
+    "a": [
+      "Rá",
+      "Ptah",
+      "Ísis",
+      "Seth"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Rá."
+  },
+  {
+    "id": "v24_mit_018",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deusa egípcia é associada à magia e maternidade?",
+    "a": [
+      "Hórus",
+      "Ísis",
+      "Ptah",
+      "Seth"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Ísis."
+  },
+  {
+    "id": "v24_mit_019",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem é o deus egípcio ligado ao submundo e à ressurreição?",
+    "a": [
+      "Osíris",
+      "Anúbis",
+      "Thoth",
+      "Bastet"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Osíris."
+  },
+  {
+    "id": "v24_mit_020",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deus egípcio é representado com cabeça de falcão?",
+    "a": [
+      "Ísis",
+      "Thoth",
+      "Seth",
+      "Hórus"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Hórus."
+  },
+  {
+    "id": "v24_mit_021",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual rei lendário aparece na Epopeia de Gilgamesh?",
+    "a": [
+      "Hamurábi",
+      "Gilgamesh",
+      "Akhenaton",
+      "Justiniano"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Gilgamesh."
+  },
+  {
+    "id": "v24_mit_022",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual povo desenvolveu a escrita cuneiforme na Mesopotâmia meridional?",
+    "a": [
+      "Egípcios",
+      "Sumérios",
+      "Fenícios",
+      "Minoicos"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Sumérios."
+  },
+  {
+    "id": "v24_mit_023",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual código jurídico babilônico é associado ao rei Hamurábi?",
+    "a": [
+      "Tabuletas cuneiformes",
+      "Vaso de Portland",
+      "Código de Hamurábi",
+      "Pedra de Roseta"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Código de Hamurábi."
+  },
+  {
+    "id": "v24_mit_024",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade mesopotâmica foi associada ao rei Nabucodonosor II?",
+    "a": [
+      "Cartago",
+      "Babilônia",
+      "Persépolis",
+      "Micenas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Babilônia."
+  },
+  {
+    "id": "v24_mit_025",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual império antigo tinha capital em Nínive?",
+    "a": [
+      "Império Assírio",
+      "Império Aquemênida",
+      "Império Hitita",
+      "Império Babilônico"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Império Assírio."
+  },
+  {
+    "id": "v24_mit_026",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual civilização construiu as pirâmides de Gizé?",
+    "a": [
+      "Elamitas",
+      "Assírios",
+      "Minoicos",
+      "Egípcios"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Egípcios."
+  },
+  {
+    "id": "v24_mit_027",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual faraó ordenou a construção da Grande Pirâmide de Gizé?",
+    "a": [
+      "Akhenaton",
+      "Quéops",
+      "Xerxes I",
+      "Hamurábi"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Quéops."
+  },
+  {
+    "id": "v24_mit_028",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual faraó promoveu o culto a Aton?",
+    "a": [
+      "Justiniano",
+      "Hamurábi",
+      "Xerxes I",
+      "Akhenaton"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Akhenaton."
+  },
+  {
+    "id": "v24_mit_029",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual pedra permitiu decifrar hieróglifos egípcios?",
+    "a": [
+      "Osíris",
+      "Pedra de Roseta",
+      "Bastet",
+      "Anúbis"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Pedra de Roseta."
+  },
+  {
+    "id": "v24_mit_030",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual rio foi central para a agricultura do Egito Antigo?",
+    "a": [
+      "Nilo",
+      "Tigre",
+      "Indo",
+      "Eufrates"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Nilo."
+  },
+  {
+    "id": "v24_mit_031",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual civilização construiu Machu Picchu?",
+    "a": [
+      "Maias",
+      "Astecas",
+      "Persas",
+      "Incas"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Incas."
+  },
+  {
+    "id": "v24_mit_032",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade era a capital do Império Asteca?",
+    "a": [
+      "Micênicos",
+      "Tenochtitlán",
+      "Elamitas",
+      "Egípcios"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Tenochtitlán."
+  },
+  {
+    "id": "v24_mit_033",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual povo mesoamericano desenvolveu o conceito do zero independentemente?",
+    "a": [
+      "Incas",
+      "Maias",
+      "Astecas",
+      "Persas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Maias."
+  },
+  {
+    "id": "v24_mit_034",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual calendário mesoamericano combina ciclos de 260 e 365 dias?",
+    "a": [
+      "Calendário maia",
+      "Bhagavad Gita",
+      "Código de Hamurábi",
+      "Juno"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Calendário maia."
+  },
+  {
+    "id": "v24_mit_035",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade maia é famosa pela pirâmide de Kukulcán?",
+    "a": [
+      "Persépolis",
+      "Tenochtitlán",
+      "Mohenjo-Daro",
+      "Chichén Itzá"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Chichén Itzá."
+  },
+  {
+    "id": "v24_mit_036",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade foi o centro político da civilização minoica?",
+    "a": [
+      "Persas",
+      "Cnossos",
+      "Egípcios",
+      "Astecas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Cnossos."
+  },
+  {
+    "id": "v24_mit_037",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual povo construiu os palácios de Cnossos?",
+    "a": [
+      "Egípcios",
+      "Assírios",
+      "Elamitas",
+      "Minoicos"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Minoicos."
+  },
+  {
+    "id": "v24_mit_038",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual civilização grega micênica tinha centro em Micenas?",
+    "a": [
+      "Egípcios",
+      "Fenícios",
+      "Assírios",
+      "Micênicos"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Micênicos."
+  },
+  {
+    "id": "v24_mit_039",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual guerra lendária é narrada na Ilíada?",
+    "a": [
+      "Maratona",
+      "Guerra de Troia",
+      "Gaugamela",
+      "Termópilas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Guerra de Troia."
+  },
+  {
+    "id": "v24_mit_040",
+    "difficulty": "dificil",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem é tradicionalmente atribuído como autor da Ilíada?",
+    "a": [
+      "Homero",
+      "Aníbal",
+      "Hamurábi",
+      "Quéops"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Homero."
+  },
+  {
+    "id": "v24_mit_041",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual instituição ateniense permitia que cidadãos homens participassem diretamente das decisões políticas na democracia clássica?",
+    "a": [
+      "Eclésia",
+      "Gerúsia",
+      "Ápela",
+      "Senado"
+    ],
+    "correct": 0,
+    "explanation": "A Eclésia era a assembleia dos cidadãos atenienses; a participação era restrita por critérios de cidadania."
+  },
+  {
+    "id": "v24_mit_042",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual órgão espartano reunia os dois reis e 28 anciãos com mais de 60 anos?",
+    "a": [
+      "Ápela",
+      "Eclésia",
+      "Eforato",
+      "Gerúsia"
+    ],
+    "correct": 3,
+    "explanation": "A Gerúsia era o conselho espartano formado pelos dois reis e 28 gerontes eleitos, com mais de 60 anos."
+  },
+  {
+    "id": "v24_mit_043",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual batalha naval de 480 a.C. foi decisiva para a resistência grega contra Xerxes I?",
+    "a": [
+      "Plateia",
+      "Salamina",
+      "Maratona",
+      "Hidaspes"
+    ],
+    "correct": 1,
+    "explanation": "A vitória naval grega em Salamina enfraqueceu a campanha persa de Xerxes."
+  },
+  {
+    "id": "v24_mit_044",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Na Macedônia antiga, qual transformação militar é associada às reformas de Filipe II?",
+    "a": [
+      "A adoção da sarissa e de uma falange reorganizada",
+      "A eliminação da cavalaria do exército",
+      "A criação de uma frota baseada exclusivamente em trirremes",
+      "A substituição da infantaria por arqueiros montados"
+    ],
+    "correct": 0,
+    "explanation": "Filipe II reorganizou a falange macedônica e empregou a sarissa, uma lança longa."
+  },
+  {
+    "id": "v24_mit_045",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual característica diferenciava a política de integração de Alexandre, o Grande, em parte de seus territórios conquistados?",
+    "a": [
+      "A substituição imediata de todas as línguas locais pelo latim",
+      "A dissolução de todas as cidades e administrações regionais",
+      "A proibição geral de casamentos entre grupos culturais",
+      "A incorporação seletiva de elites e práticas locais ao governo macedônico"
+    ],
+    "correct": 3,
+    "explanation": "Alexandre adotou, em diferentes contextos, práticas de integração de elites e costumes locais."
+  },
+  {
+    "id": "v24_mit_046",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual foi uma consequência política da unificação promovida por Qin Shi Huang?",
+    "a": [
+      "A adoção do alfabeto fenício como escrita oficial",
+      "A transferência da capital imperial para Constantinopla",
+      "A padronização de escrita, pesos, medidas e sistemas administrativos",
+      "A restauração das antigas fronteiras feudais sem autoridade central"
+    ],
+    "correct": 2,
+    "explanation": "O governo Qin promoveu padronizações administrativas e materiais para consolidar a unificação."
+  },
+  {
+    "id": "v24_mit_047",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem foi o primeiro imperador da China unificada?",
+    "a": [
+      "Ciro, o Grande",
+      "Constantino",
+      "Nabucodonosor II",
+      "Qin Shi Huang"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Qin Shi Huang."
+  },
+  {
+    "id": "v24_mit_048",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual função defensiva a Grande Muralha exerceu em diferentes períodos da história chinesa?",
+    "a": [
+      "Impedir terremotos e deslizamentos nas planícies centrais",
+      "Separar permanentemente os territórios agrícolas dos portos marítimos",
+      "Servir como canal contínuo de irrigação imperial",
+      "Dificultar incursões e controlar fluxos nas fronteiras setentrionais"
+    ],
+    "correct": 3,
+    "explanation": "As muralhas e fortificações foram ampliadas em diferentes épocas para defesa e controle de fronteiras."
+  },
+  {
+    "id": "v24_mit_049",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual pensador chinês fundou a tradição do confucionismo?",
+    "a": [
+      "Anfiteatro Flaviano",
+      "Fenrir",
+      "Mansa Musa",
+      "Confúcio"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Confúcio."
+  },
+  {
+    "id": "v24_mit_050",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual texto clássico é atribuído a Laozi?",
+    "a": [
+      "Bhagavad Gita",
+      "Enuma Elish",
+      "Tao Te Ching",
+      "Mahabharata"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Tao Te Ching."
+  },
+  {
+    "id": "v24_mit_051",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade foi capital do Império Bizantino?",
+    "a": [
+      "Micênicos",
+      "Assírios",
+      "Constantinopla",
+      "Egípcios"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Constantinopla."
+  },
+  {
+    "id": "v24_mit_052",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual imperador romano ordenou a construção de Constantinopla?",
+    "a": [
+      "Constantino",
+      "Xerxes I",
+      "Justiniano",
+      "Akhenaton"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Constantino."
+  },
+  {
+    "id": "v24_mit_053",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual foi o principal objetivo jurídico da compilação ordenada por Justiniano?",
+    "a": [
+      "Reunir e sistematizar o direito romano em um corpo normativo",
+      "Uniformizar os calendários religiosos do império",
+      "Substituir o direito romano por códigos germânicos",
+      "Criar uma legislação exclusiva para o comércio marítimo"
+    ],
+    "correct": 0,
+    "explanation": "O Corpus Juris Civilis compilou e organizou o direito romano, influenciando tradições jurídicas posteriores."
+  },
+  {
+    "id": "v24_mit_054",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual povo fundou a cidade de Cartago?",
+    "a": [
+      "Sumérios",
+      "Assírios",
+      "Fenícios",
+      "Minoicos"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Fenícios."
+  },
+  {
+    "id": "v24_mit_055",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual general cartaginês atravessou os Alpes com elefantes?",
+    "a": [
+      "Aníbal",
+      "Mansa Musa",
+      "Constantinopla",
+      "Nilo"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Aníbal."
+  },
+  {
+    "id": "v24_mit_056",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual língua era predominante na administração do Império Romano do Ocidente?",
+    "a": [
+      "Maias",
+      "Incas",
+      "Latim",
+      "Persas"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Latim."
+  },
+  {
+    "id": "v24_mit_057",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual vulcão soterrou Pompeia em 79 d.C.?",
+    "a": [
+      "Cnossos",
+      "Ísis",
+      "Vesúvio",
+      "Sumérios"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Vesúvio."
+  },
+  {
+    "id": "v24_mit_058",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual imperador romano legalizou o cristianismo pelo Édito de Milão?",
+    "a": [
+      "Akhenaton",
+      "Hamurábi",
+      "Justiniano",
+      "Constantino"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Constantino."
+  },
+  {
+    "id": "v24_mit_059",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual estrutura romana era usada para corridas de bigas?",
+    "a": [
+      "Xerxes I",
+      "Qin Shi Huang",
+      "Circo Máximo",
+      "Prometeu"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Circo Máximo."
+  },
+  {
+    "id": "v24_mit_060",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual anfiteatro romano é conhecido como Coliseu?",
+    "a": [
+      "Rá",
+      "Constantino",
+      "Código de Hamurábi",
+      "Anfiteatro Flaviano"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Anfiteatro Flaviano."
+  },
+  {
+    "id": "v24_mit_061",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual povo antigo desenvolveu o alfabeto fonético que influenciou o grego?",
+    "a": [
+      "Minoicos",
+      "Fenícios",
+      "Sumérios",
+      "Elamitas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Fenícios."
+  },
+  {
+    "id": "v24_mit_062",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade fenícia é associada à produção de púrpura?",
+    "a": [
+      "Tiro",
+      "Uruk",
+      "Nínive",
+      "Cnossos"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Tiro."
+  },
+  {
+    "id": "v24_mit_063",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual império persa foi fundado por Ciro, o Grande?",
+    "a": [
+      "Império Aquemênida",
+      "Fenícios",
+      "Micênicos",
+      "Sumérios"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Império Aquemênida."
+  },
+  {
+    "id": "v24_mit_064",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual rei persa invadiu a Grécia em 480 a.C.?",
+    "a": [
+      "Hamurábi",
+      "Xerxes I",
+      "Akhenaton",
+      "Quéops"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Xerxes I."
+  },
+  {
+    "id": "v24_mit_065",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual batalha encerrou a invasão persa na Grécia em 480 a.C.?",
+    "a": [
+      "Hidaspes",
+      "Gaugamela",
+      "Salamina",
+      "Maratona"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Salamina."
+  },
+  {
+    "id": "v24_mit_066",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual era o nome da escrita usada na civilização do Vale do Indo?",
+    "a": [
+      "Elamitas",
+      "Escrita harappiana",
+      "Micênicos",
+      "Minoicos"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Escrita harappiana."
+  },
+  {
+    "id": "v24_mit_067",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade do Vale do Indo era conhecida por planejamento urbano e drenagem?",
+    "a": [
+      "Mohenjo-Daro",
+      "Tenochtitlán",
+      "Persépolis",
+      "Babilônia"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Mohenjo-Daro."
+  },
+  {
+    "id": "v24_mit_068",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual reino africano antigo tinha Meroé como importante centro?",
+    "a": [
+      "Sumérios",
+      "Egípcios",
+      "Micênicos",
+      "Reino de Cuxe"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Reino de Cuxe."
+  },
+  {
+    "id": "v24_mit_069",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade foi um importante centro comercial do Império do Mali?",
+    "a": [
+      "Timbuktu",
+      "Elamitas",
+      "Sumérios",
+      "Fenícios"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Timbuktu."
+  },
+  {
+    "id": "v24_mit_070",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Quem foi o famoso governante do Mali que fez peregrinação a Meca?",
+    "a": [
+      "Akhenaton",
+      "Constantino",
+      "Mansa Musa",
+      "Justiniano"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Mansa Musa."
+  },
+  {
+    "id": "v24_mit_071",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual povo construiu os moais da Ilha de Páscoa?",
+    "a": [
+      "Rapa Nui",
+      "Minoicos",
+      "Sumérios",
+      "Elamitas"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Rapa Nui."
+  },
+  {
+    "id": "v24_mit_072",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual civilização antiga floresceu na ilha de Creta?",
+    "a": [
+      "Elamitas",
+      "Minoica",
+      "Astecas",
+      "Fenícios"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Minoica."
+  },
+  {
+    "id": "v24_mit_073",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual é o nome romano da deusa grega Hera?",
+    "a": [
+      "Hera",
+      "Juno",
+      "Zeus",
+      "Ares"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Juno."
+  },
+  {
+    "id": "v24_mit_074",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual é o nome romano do deus grego Hermes?",
+    "a": [
+      "Dioniso",
+      "Afrodite",
+      "Poseidon",
+      "Mercúrio"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Mercúrio."
+  },
+  {
+    "id": "v24_mit_075",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual deus hindu é conhecido como removedor de obstáculos?",
+    "a": [
+      "Ganesha",
+      "Deméter",
+      "Dioniso",
+      "Ártemis"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Ganesha."
+  },
+  {
+    "id": "v24_mit_076",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Na tradição hindu, quem é o preservador na Trimúrti?",
+    "a": [
+      "Vishnu",
+      "Aníbal",
+      "Hamurábi",
+      "Quéops"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Vishnu."
+  },
+  {
+    "id": "v24_mit_077",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual épico sânscrito narra a guerra entre Pandavas e Kauravas?",
+    "a": [
+      "Gaugamela",
+      "Mahabharata",
+      "Salamina",
+      "Termópilas"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Mahabharata."
+  },
+  {
+    "id": "v24_mit_078",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual texto hindu contém o diálogo entre Krishna e Arjuna?",
+    "a": [
+      "Bhagavad Gita",
+      "Mahabharata",
+      "Odisseia",
+      "Enuma Elish"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Bhagavad Gita."
+  },
+  {
+    "id": "v24_mit_079",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual civilização antiga habitou a região de Elam?",
+    "a": [
+      "Egípcios",
+      "Elamitas",
+      "Assírios",
+      "Minoicos"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Elamitas."
+  },
+  {
+    "id": "v24_mit_080",
+    "difficulty": "genio",
+    "category": "Mitologia e Civilizações Antigas",
+    "q": "Qual cidade suméria é associada ao rei Gilgamesh?",
+    "a": [
+      "Uruk",
+      "Cartago",
+      "Tiro",
+      "Nínive"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Uruk."
+  },
+  {
+    "id": "v24_fil_001",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Na alegoria da caverna, qual elemento representa o conhecimento obtido pela razão em oposição às aparências?",
+    "a": [
+      "As sombras projetadas na parede",
+      "Os ecos que os prisioneiros confundem com vozes",
+      "A contemplação do mundo exterior após a saída da caverna",
+      "As correntes que impedem os prisioneiros de se mover"
+    ],
+    "correct": 2,
+    "explanation": "A saída da caverna simboliza a passagem das aparências sensíveis ao conhecimento inteligível."
+  },
+  {
+    "id": "v24_fil_002",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Na filosofia de Aristóteles, qual conceito explica a passagem de uma capacidade para sua realização?",
+    "a": [
+      "Livre-arbítrio",
+      "Ato e potência",
+      "Contrato social",
+      "Utilitarismo"
+    ],
+    "correct": 1,
+    "explanation": "Ato e potência explicam mudança e atualização de capacidades na metafísica aristotélica."
+  },
+  {
+    "id": "v24_fil_003",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual procedimento caracteriza o método socrático de investigação?",
+    "a": [
+      "Derivar conclusões exclusivamente de experimentos laboratoriais",
+      "Interrogar definições e expor contradições para estimular o exame racional",
+      "Apresentar doutrinas prontas para memorização",
+      "Substituir argumentos por relatos de autoridade"
+    ],
+    "correct": 1,
+    "explanation": "O método socrático usa perguntas e exame crítico para testar definições e crenças."
+  },
+  {
+    "id": "v24_fil_004",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual distinção institucional separa a Academia de Platão do Liceu de Aristóteles?",
+    "a": [
+      "A Academia era uma escola estoica; o Liceu, uma escola cética",
+      "A Academia foi fundada por Platão; o Liceu, por Aristóteles",
+      "A Academia funcionava em Roma; o Liceu, em Alexandria",
+      "A Academia ensinava apenas matemática; o Liceu, apenas retórica"
+    ],
+    "correct": 1,
+    "explanation": "Platão fundou a Academia e Aristóteles fundou o Liceu em Atenas."
+  },
+  {
+    "id": "v24_fil_005",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual tese ética central é associada ao epicurismo?",
+    "a": [
+      "O prazer entendido como ausência de perturbação e de dor",
+      "A felicidade entendida como busca ilimitada de sensações intensas",
+      "A liberdade entendida como rejeição de toda forma de amizade",
+      "A virtude entendida como obediência incondicional às convenções políticas"
+    ],
+    "correct": 0,
+    "explanation": "Epicuro associa a felicidade à ataraxia e à ausência de dor, não ao excesso de prazeres."
+  },
+  {
+    "id": "v24_fil_006",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Meditações?",
+    "a": [
+      "Marco Aurélio",
+      "Michel Foucault",
+      "Immanuel Kant",
+      "Thomas Hobbes"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Marco Aurélio."
+  },
+  {
+    "id": "v24_fil_007",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo estoico foi tutor de Nero?",
+    "a": [
+      "Sêneca",
+      "Sócrates",
+      "Epicuro",
+      "Platão"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Sêneca."
+  },
+  {
+    "id": "v24_fil_008",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Encheirídion, manual estoico?",
+    "a": [
+      "Epicteto",
+      "Epicuro",
+      "Sócrates",
+      "John Rawls"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Epicteto."
+  },
+  {
+    "id": "v24_fil_009",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual escola helenística defendia a suspensão do juízo?",
+    "a": [
+      "Epicurismo",
+      "Estoicismo",
+      "Platonismo",
+      "Ceticismo"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Ceticismo."
+  },
+  {
+    "id": "v24_fil_010",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo é associado ao paradoxo do mentiroso?",
+    "a": [
+      "Eubúlides de Mileto",
+      "Bertrand Russell",
+      "Zenão de Eleia",
+      "Epimênides de Creta"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Eubúlides de Mileto."
+  },
+  {
+    "id": "v24_fil_011",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem formulou a teoria das ideias ou formas?",
+    "a": [
+      "Epicteto",
+      "Epicuro",
+      "Sêneca",
+      "Platão"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Platão."
+  },
+  {
+    "id": "v24_fil_012",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo escreveu Metafísica?",
+    "a": [
+      "Georg Hegel",
+      "John Rawls",
+      "Aristóteles",
+      "John Locke"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Aristóteles."
+  },
+  {
+    "id": "v24_fil_013",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem é associado ao método da maiêutica?",
+    "a": [
+      "John Rawls",
+      "Epicteto",
+      "Epicuro",
+      "Sócrates"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Sócrates."
+  },
+  {
+    "id": "v24_fil_014",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual pensador escreveu O Príncipe?",
+    "a": [
+      "Jean-Paul Sartre",
+      "Ludwig Wittgenstein",
+      "Bertrand Russell",
+      "Nicolau Maquiavel"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Nicolau Maquiavel."
+  },
+  {
+    "id": "v24_fil_015",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Leviatã?",
+    "a": [
+      "Thomas Hobbes",
+      "Jürgen Habermas",
+      "Michel Foucault",
+      "Immanuel Kant"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Thomas Hobbes."
+  },
+  {
+    "id": "v24_fil_016",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo defendeu o contrato social em Do Contrato Social?",
+    "a": [
+      "Jean-Paul Sartre",
+      "Friedrich Nietzsche",
+      "Ludwig Wittgenstein",
+      "Jean-Jacques Rousseau"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Jean-Jacques Rousseau."
+  },
+  {
+    "id": "v24_fil_017",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Segundo Tratado sobre o Governo?",
+    "a": [
+      "John Locke",
+      "John Rawls",
+      "Aristóteles",
+      "Georg Hegel"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é John Locke."
+  },
+  {
+    "id": "v24_fil_018",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual pensador é associado à separação dos poderes?",
+    "a": [
+      "Aristóteles",
+      "Georg Hegel",
+      "Montesquieu",
+      "John Rawls"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Montesquieu."
+  },
+  {
+    "id": "v24_fil_019",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Crítica da Razão Pura?",
+    "a": [
+      "Jürgen Habermas",
+      "Aristóteles",
+      "Thomas Hobbes",
+      "Immanuel Kant"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Immanuel Kant."
+  },
+  {
+    "id": "v24_fil_020",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo formulou o imperativo categórico?",
+    "a": [
+      "Immanuel Kant",
+      "Georg Hegel",
+      "Thomas Hobbes",
+      "Michel Foucault"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Immanuel Kant."
+  },
+  {
+    "id": "v24_fil_021",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Fenomenologia do Espírito?",
+    "a": [
+      "John Rawls",
+      "John Locke",
+      "Georg Hegel",
+      "Aristóteles"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Georg Hegel."
+  },
+  {
+    "id": "v24_fil_022",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo alemão escreveu O Mundo como Vontade e Representação?",
+    "a": [
+      "Arthur Schopenhauer",
+      "Jean-Jacques Rousseau",
+      "Friedrich Nietzsche",
+      "Ludwig Wittgenstein"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Arthur Schopenhauer."
+  },
+  {
+    "id": "v24_fil_023",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem cunhou o termo 'vontade de poder' na filosofia moderna?",
+    "a": [
+      "Jean-Jacques Rousseau",
+      "Friedrich Nietzsche",
+      "Bertrand Russell",
+      "Ludwig Wittgenstein"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Friedrich Nietzsche."
+  },
+  {
+    "id": "v24_fil_024",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo anunciou a morte de Deus?",
+    "a": [
+      "Jean-Jacques Rousseau",
+      "Friedrich Nietzsche",
+      "Ludwig Wittgenstein",
+      "Jean-Paul Sartre"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Friedrich Nietzsche."
+  },
+  {
+    "id": "v24_fil_025",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Assim Falou Zaratustra?",
+    "a": [
+      "Ludwig Wittgenstein",
+      "Bertrand Russell",
+      "Friedrich Nietzsche",
+      "Jean-Jacques Rousseau"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Friedrich Nietzsche."
+  },
+  {
+    "id": "v24_fil_026",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo é associado ao existencialismo e à obra O Ser e o Nada?",
+    "a": [
+      "Jürgen Habermas",
+      "Jean-Paul Sartre",
+      "Bertrand Russell",
+      "Michel Foucault"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Jean-Paul Sartre."
+  },
+  {
+    "id": "v24_fil_027",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu O Segundo Sexo?",
+    "a": [
+      "Ludwig Wittgenstein",
+      "Simone de Beauvoir",
+      "Bertrand Russell",
+      "Friedrich Nietzsche"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Simone de Beauvoir."
+  },
+  {
+    "id": "v24_fil_028",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo dinamarquês é considerado precursor do existencialismo?",
+    "a": [
+      "Bertrand Russell",
+      "Jean-Paul Sartre",
+      "Jürgen Habermas",
+      "Søren Kierkegaard"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Søren Kierkegaard."
+  },
+  {
+    "id": "v24_fil_029",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Ser e Tempo?",
+    "a": [
+      "Bertrand Russell",
+      "Michel Foucault",
+      "Jean-Paul Sartre",
+      "Martin Heidegger"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Martin Heidegger."
+  },
+  {
+    "id": "v24_fil_030",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo desenvolveu a ideia de absurdo em O Mito de Sísifo?",
+    "a": [
+      "Aristóteles",
+      "Thomas Hobbes",
+      "Albert Camus",
+      "Immanuel Kant"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Albert Camus."
+  },
+  {
+    "id": "v24_fil_031",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Investigações Filosóficas?",
+    "a": [
+      "Bertrand Russell",
+      "Friedrich Nietzsche",
+      "Jean-Jacques Rousseau",
+      "Ludwig Wittgenstein"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Ludwig Wittgenstein."
+  },
+  {
+    "id": "v24_fil_032",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo é associado à distinção entre sentido e referência?",
+    "a": [
+      "Georg Hegel",
+      "Thomas Hobbes",
+      "Immanuel Kant",
+      "Gottlob Frege"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Gottlob Frege."
+  },
+  {
+    "id": "v24_fil_033",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Princípios da Matemática em coautoria com Alfred North Whitehead?",
+    "a": [
+      "Michel Foucault",
+      "Jürgen Habermas",
+      "Jean-Paul Sartre",
+      "Bertrand Russell"
+    ],
+    "correct": 3,
+    "explanation": "Bertrand Russell escreveu a obra em coautoria com Alfred North Whitehead."
+  },
+  {
+    "id": "v24_fil_034",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo desenvolveu o falsificacionismo?",
+    "a": [
+      "John Locke",
+      "Georg Hegel",
+      "Aristóteles",
+      "Karl Popper"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Karl Popper."
+  },
+  {
+    "id": "v24_fil_035",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu A Estrutura das Revoluções Científicas?",
+    "a": [
+      "Aristóteles",
+      "Georg Hegel",
+      "John Rawls",
+      "Thomas Kuhn"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Thomas Kuhn."
+  },
+  {
+    "id": "v24_fil_036",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo da ciência popularizou o conceito de paradigma científico?",
+    "a": [
+      "Thomas Kuhn",
+      "John Locke",
+      "Georg Hegel",
+      "Aristóteles"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Thomas Kuhn."
+  },
+  {
+    "id": "v24_fil_037",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Vigiar e Punir?",
+    "a": [
+      "Bertrand Russell",
+      "Jürgen Habermas",
+      "Michel Foucault",
+      "Jean-Paul Sartre"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Michel Foucault."
+  },
+  {
+    "id": "v24_fil_038",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual pensador desenvolveu o conceito de habitus?",
+    "a": [
+      "Pierre Bourdieu",
+      "Jürgen Habermas",
+      "Michel Foucault",
+      "Bertrand Russell"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Pierre Bourdieu."
+  },
+  {
+    "id": "v24_fil_039",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Dialética do Esclarecimento com Theodor Adorno?",
+    "a": [
+      "Max Horkheimer",
+      "Jürgen Habermas",
+      "Thomas Hobbes",
+      "Michel Foucault"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Max Horkheimer."
+  },
+  {
+    "id": "v24_fil_040",
+    "difficulty": "dificil",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo escreveu A Condição Humana?",
+    "a": [
+      "Jürgen Habermas",
+      "Thomas Hobbes",
+      "Immanuel Kant",
+      "Hannah Arendt"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Hannah Arendt."
+  },
+  {
+    "id": "v24_fil_041",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Uma Teoria da Justiça?",
+    "a": [
+      "John Rawls",
+      "Georg Hegel",
+      "Aristóteles",
+      "John Locke"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é John Rawls."
+  },
+  {
+    "id": "v24_fil_042",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo propôs o princípio da diferença?",
+    "a": [
+      "John Rawls",
+      "Aristóteles",
+      "Georg Hegel",
+      "John Locke"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é John Rawls."
+  },
+  {
+    "id": "v24_fil_043",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Anarquia, Estado e Utopia?",
+    "a": [
+      "Aristóteles",
+      "Immanuel Kant",
+      "Thomas Hobbes",
+      "Robert Nozick"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Robert Nozick."
+  },
+  {
+    "id": "v24_fil_044",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo defendeu a ética do discurso?",
+    "a": [
+      "Jean-Paul Sartre",
+      "Jürgen Habermas",
+      "Bertrand Russell",
+      "Michel Foucault"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Jürgen Habermas."
+  },
+  {
+    "id": "v24_fil_045",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem desenvolveu a abordagem das capacidades na filosofia política?",
+    "a": [
+      "Jean-Paul Sartre",
+      "Michel Foucault",
+      "Jürgen Habermas",
+      "Martha Nussbaum"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Martha Nussbaum."
+  },
+  {
+    "id": "v24_fil_046",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo chinês é associado ao princípio do Dao?",
+    "a": [
+      "Laozi",
+      "Epicuro",
+      "Sêneca",
+      "Platão"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Laozi."
+  },
+  {
+    "id": "v24_fil_047",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem compilou os Analectos?",
+    "a": [
+      "Discípulos de Confúcio",
+      "Laozi",
+      "Pierre Bourdieu",
+      "Arthur Schopenhauer"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Discípulos de Confúcio."
+  },
+  {
+    "id": "v24_fil_048",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual tradição filosófica indiana investiga a não dualidade?",
+    "a": [
+      "Aristotelismo",
+      "Fenomenologia",
+      "Existencialismo",
+      "Advaita Vedanta"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Advaita Vedanta."
+  },
+  {
+    "id": "v24_fil_049",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo indiano é associado ao conceito de vazio em Madhyamaka?",
+    "a": [
+      "Sócrates",
+      "Nagarjuna",
+      "John Locke",
+      "John Rawls"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Nagarjuna."
+  },
+  {
+    "id": "v24_fil_050",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem fundou o budismo histórico?",
+    "a": [
+      "Siddhartha Gautama",
+      "Friedrich Nietzsche",
+      "Ludwig Wittgenstein",
+      "Jean-Paul Sartre"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Siddhartha Gautama."
+  },
+  {
+    "id": "v24_fil_051",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Na tradição aristotélica, por que a metafísica é chamada de estudo do “ser enquanto ser”?",
+    "a": [
+      "Porque estuda apenas as regras formais de inferência válida",
+      "Porque descreve exclusivamente a experiência subjetiva e a consciência individual",
+      "Porque examina somente a origem empírica do conhecimento científico",
+      "Porque investiga propriedades e princípios que pertencem aos entes em geral"
+    ],
+    "correct": 3,
+    "explanation": "A metafísica investiga o ser e seus princípios mais gerais, não apenas uma classe particular de entes."
+  },
+  {
+    "id": "v24_fil_052",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Em epistemologia, qual problema é central na análise clássica do conhecimento proposicional?",
+    "a": [
+      "A relação entre forma, ritmo e métrica na composição poética",
+      "A relação entre soberania, território e legitimidade política",
+      "A relação entre crença, verdade e justificação",
+      "A relação entre gosto, beleza e avaliação de obras artísticas"
+    ],
+    "correct": 2,
+    "explanation": "A análise tradicional do conhecimento discute crença verdadeira justificada, embora essa definição tenha sido contestada."
+  },
+  {
+    "id": "v24_fil_053",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Em lógica formal, o que caracteriza a validade de um argumento dedutivo?",
+    "a": [
+      "A conclusão ser mais provável do que cada premissa isoladamente",
+      "As premissas serem aceitas pela maioria dos especialistas da área",
+      "Não existir situação em que as premissas sejam verdadeiras e a conclusão falsa",
+      "Ao menos uma premissa ter sido confirmada por experimento científico"
+    ],
+    "correct": 2,
+    "explanation": "A validade depende da forma inferencial: premissas verdadeiras não podem levar a uma conclusão falsa."
+  },
+  {
+    "id": "v24_fil_054",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual distinção é frequentemente usada para separar ética normativa de metaética?",
+    "a": [
+      "A ética normativa estuda a beleza; a metaética investiga exclusivamente a lógica formal",
+      "A ética normativa trata apenas de instituições políticas; a metaética trata apenas de religião",
+      "A ética normativa avalia o que devemos fazer; a metaética examina o significado e o estatuto dos juízos morais",
+      "A ética normativa descreve costumes existentes; a metaética determina diretamente leis jurídicas"
+    ],
+    "correct": 2,
+    "explanation": "A ética normativa propõe e avalia normas; a metaética investiga a natureza e o significado da moralidade."
+  },
+  {
+    "id": "v24_fil_055",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual ramo da filosofia investiga a beleza, o gosto e a experiência artística?",
+    "a": [
+      "Metafísica",
+      "Estética",
+      "Ontologia",
+      "Lógica"
+    ],
+    "correct": 1,
+    "explanation": "A estética investiga questões relacionadas à beleza, ao gosto e à experiência artística."
+  },
+  {
+    "id": "v24_fil_056",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual condição torna um raciocínio dedutivo válido, independentemente de as premissas serem de fato verdadeiras?",
+    "a": [
+      "Se as premissas forem verdadeiras, a conclusão não poderá ser falsa",
+      "A conclusão deve repetir literalmente uma das premissas",
+      "As premissas precisam ser confirmadas por observação empírica",
+      "A conclusão deve ser mais abrangente do que todas as premissas"
+    ],
+    "correct": 0,
+    "explanation": "Validade é uma propriedade da relação lógica entre premissas e conclusão, não da verdade factual das premissas."
+  },
+  {
+    "id": "v24_fil_057",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Por que uma generalização indutiva não oferece a mesma necessidade lógica de uma dedução válida?",
+    "a": [
+      "Porque a indução só pode usar proposições matemáticas",
+      "Porque a indução sempre parte de premissas falsas",
+      "Porque novas observações podem contrariar a conclusão generalizada",
+      "Porque a dedução depende de amostras estatísticas"
+    ],
+    "correct": 2,
+    "explanation": "A indução amplia o conteúdo das premissas e suas conclusões permanecem revisáveis diante de novos dados."
+  },
+  {
+    "id": "v24_fil_058",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual falácia ataca a pessoa em vez do argumento?",
+    "a": [
+      "Falso dilema",
+      "Espantalho",
+      "Falsa causa",
+      "Ad hominem"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Ad hominem."
+  },
+  {
+    "id": "v24_fil_059",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual falácia presume que uma sequência de eventos prova causalidade?",
+    "a": [
+      "Falso dilema",
+      "Ad hominem",
+      "Espantalho",
+      "Falsa causa"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Falsa causa."
+  },
+  {
+    "id": "v24_fil_060",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual paradoxo trata de um navio cujas peças são substituídas gradualmente?",
+    "a": [
+      "Paradoxo de Epicuro",
+      "Paradoxo de Zenão",
+      "Navio de Teseu",
+      "Paradoxo de Russell"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Navio de Teseu."
+  },
+  {
+    "id": "v24_fil_061",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual paradoxo questiona a possibilidade de movimento por divisões infinitas?",
+    "a": [
+      "Paradoxo de Zenão",
+      "Paradoxo de Epicuro",
+      "Navio de Teseu",
+      "Paradoxo de Russell"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Paradoxo de Zenão."
+  },
+  {
+    "id": "v24_fil_062",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual experimento mental pergunta se seria moralmente aceitável desviar um bonde para salvar cinco pessoas sacrificando uma?",
+    "a": [
+      "Dilema de Heinz",
+      "Problema do bonde",
+      "Paradoxo do mentiroso",
+      "Dilema do prisioneiro"
+    ],
+    "correct": 1,
+    "explanation": "O problema do bonde é um experimento mental clássico da ética normativa."
+  },
+  {
+    "id": "v24_fil_063",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual crítica clássica ao utilitarismo aponta dificuldade em proteger direitos individuais?",
+    "a": [
+      "A teoria proíbe comparar consequências e resultados de ações distintas.",
+      "A maximização do saldo geral de bem-estar pode justificar sacrificar interesses de uma minoria",
+      "A teoria considera apenas intenções individuais e ignora os efeitos das escolhas.",
+      "A teoria afirma que todas as ações produzem exatamente a mesma quantidade de prazer."
+    ],
+    "correct": 1,
+    "explanation": "Uma crítica recorrente é que a agregação do bem-estar pode entrar em conflito com direitos e limites individuais."
+  },
+  {
+    "id": "v24_fil_064",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Na ética kantiana, o que diferencia agir por dever de agir apenas conforme o dever?",
+    "a": [
+      "Agir por dever é ter o respeito à lei moral como motivo determinante",
+      "Agir por dever depende exclusivamente das consequências previstas",
+      "Agir conforme o dever exige que a ação seja praticada sem qualquer regra",
+      "Agir conforme o dever é sempre agir por interesse pessoal"
+    ],
+    "correct": 0,
+    "explanation": "Para Kant, o valor moral está ligado ao motivo: agir por respeito à lei moral."
+  },
+  {
+    "id": "v24_fil_065",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual teoria ética enfatiza caráter e virtudes?",
+    "a": [
+      "Consequencialismo",
+      "Ética das virtudes",
+      "Contrato social",
+      "Imperativo categórico"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Ética das virtudes."
+  },
+  {
+    "id": "v24_fil_066",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Utilitarismo?",
+    "a": [
+      "Bertrand Russell",
+      "Jean-Paul Sartre",
+      "Michel Foucault",
+      "John Stuart Mill"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é John Stuart Mill."
+  },
+  {
+    "id": "v24_fil_067",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo utilitarista escreveu Uma Introdução aos Princípios da Moral e da Legislação?",
+    "a": [
+      "Jeremy Bentham",
+      "Thomas Hobbes",
+      "Michel Foucault",
+      "Jürgen Habermas"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Jeremy Bentham."
+  },
+  {
+    "id": "v24_fil_068",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem formulou a distinção entre fenômeno e coisa em si?",
+    "a": [
+      "Thomas Hobbes",
+      "Michel Foucault",
+      "Immanuel Kant",
+      "Jürgen Habermas"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Immanuel Kant."
+  },
+  {
+    "id": "v24_fil_069",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo desenvolveu a dialética do senhor e do escravo?",
+    "a": [
+      "Georg Hegel",
+      "John Rawls",
+      "Aristóteles",
+      "John Locke"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Georg Hegel."
+  },
+  {
+    "id": "v24_fil_070",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu O Capital?",
+    "a": [
+      "John Rawls",
+      "Epicteto",
+      "Sócrates",
+      "Karl Marx"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Karl Marx."
+  },
+  {
+    "id": "v24_fil_071",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual pensador escreveu A Ideologia Alemã com Friedrich Engels?",
+    "a": [
+      "Karl Marx",
+      "Epicteto",
+      "John Locke",
+      "Sócrates"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Karl Marx."
+  },
+  {
+    "id": "v24_fil_072",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo formulou a crítica da indústria cultural?",
+    "a": [
+      "Thomas Hobbes",
+      "Immanuel Kant",
+      "Theodor Adorno",
+      "Jürgen Habermas"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Theodor Adorno."
+  },
+  {
+    "id": "v24_fil_073",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu O Conceito de Angústia?",
+    "a": [
+      "Jean-Paul Sartre",
+      "Søren Kierkegaard",
+      "Bertrand Russell",
+      "Ludwig Wittgenstein"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Søren Kierkegaard."
+  },
+  {
+    "id": "v24_fil_074",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo francês desenvolveu análises sobre biopoder e biopolítica em seus estudos sobre poder e instituições?",
+    "a": [
+      "Michel Foucault",
+      "Jürgen Habermas",
+      "Jean-Paul Sartre",
+      "Bertrand Russell"
+    ],
+    "correct": 0,
+    "explanation": "Michel Foucault desenvolveu análises sobre biopoder e biopolítica em seus estudos sobre poder."
+  },
+  {
+    "id": "v24_fil_075",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu A Sociedade do Espetáculo?",
+    "a": [
+      "Georg Hegel",
+      "John Rawls",
+      "Guy Debord",
+      "John Locke"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Guy Debord."
+  },
+  {
+    "id": "v24_fil_076",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo brasileiro escreveu O que é Ideologia?",
+    "a": [
+      "Marilena Chaui",
+      "Jürgen Habermas",
+      "Immanuel Kant",
+      "Thomas Hobbes"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Marilena Chaui."
+  },
+  {
+    "id": "v24_fil_077",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Pedagogia do Oprimido?",
+    "a": [
+      "Thomas Hobbes",
+      "Paulo Freire",
+      "Aristóteles",
+      "Immanuel Kant"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Paulo Freire."
+  },
+  {
+    "id": "v24_fil_078",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual pensador brasileiro desenvolveu a ideia de antropofagia cultural?",
+    "a": [
+      "Oswald de Andrade",
+      "Bertrand Russell",
+      "Jean-Paul Sartre",
+      "Friedrich Nietzsche"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Oswald de Andrade."
+  },
+  {
+    "id": "v24_fil_079",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Quem escreveu Casa-Grande & Senzala?",
+    "a": [
+      "Michel Foucault",
+      "Bertrand Russell",
+      "Jürgen Habermas",
+      "Gilberto Freyre"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Gilberto Freyre."
+  },
+  {
+    "id": "v24_fil_080",
+    "difficulty": "genio",
+    "category": "Filosofia e Pensamento",
+    "q": "Qual filósofo da linguagem propôs os atos de fala?",
+    "a": [
+      "Thomas Hobbes",
+      "J. L. Austin",
+      "Georg Hegel",
+      "Immanuel Kant"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é J. L. Austin."
+  },
+  {
+    "id": "v24_med_001",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual característica do músculo cardíaco permite que o coração mantenha contrações coordenadas?",
+    "a": [
+      "Desmossomos e junções de ancoragem que mantêm as fibras unidas durante a contração",
+      "Placas motoras que recebem comandos voluntários de neurônios somáticos",
+      "Discos intercalares com junções comunicantes entre cardiomiócitos",
+      "Fibras musculares lisas organizadas em camadas sem estriações"
+    ],
+    "correct": 2,
+    "explanation": "Os discos intercalares conectam cardiomiócitos mecanicamente e eletricamente, favorecendo contração coordenada."
+  },
+  {
+    "id": "v24_med_002",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual característica da barreira alvéolo-capilar favorece a difusão rápida de gases?",
+    "a": [
+      "Membrana alveolar espessa, com pequena área de contato e baixa permeabilidade",
+      "Grande distância entre o ar alveolar e o sangue capilar",
+      "Camada cartilaginosa entre os alvéolos e os capilares pulmonares",
+      "Epitélio alveolar e endotélio capilar muito delgados, com grande área de contato"
+    ],
+    "correct": 3,
+    "explanation": "A barreira fina e a grande área alveolar facilitam a difusão de O₂ e CO₂."
+  },
+  {
+    "id": "v24_med_003",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual característica da hemoglobina permite que a hemácia transporte oxigênio de forma reversível?",
+    "a": [
+      "A hemoglobina converte oxigênio molecular em dióxido de carbono nos tecidos",
+      "A cadeia globínica liga oxigênio de forma permanente e irreversível",
+      "O ferro férrico do heme transporta oxigênio com maior afinidade que o ferro ferroso",
+      "Os grupos heme com ferro ferroso ligam O₂ de modo reversível"
+    ],
+    "correct": 3,
+    "explanation": "O ferro ferroso (Fe²⁺) dos grupos heme liga oxigênio reversivelmente."
+  },
+  {
+    "id": "v24_med_004",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual evento inicial da hemostasia primária ocorre após uma lesão do endotélio vascular?",
+    "a": [
+      "Adesão plaquetária ao local lesado, mediada pelo fator de von Willebrand",
+      "Ativação da plasmina para dissolver o tampão plaquetário recém-formado",
+      "Conversão de protrombina em trombina como etapa exclusiva da hemostasia primária",
+      "Produção de anticorpos por plaquetas para neutralizar microrganismos"
+    ],
+    "correct": 0,
+    "explanation": "A adesão plaquetária ao subendotélio é etapa inicial da hemostasia primária."
+  },
+  {
+    "id": "v24_med_005",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual processo realizado pelo fígado é essencial para a eliminação de bilirrubina?",
+    "a": [
+      "Oxidação da bilirrubina em oxigênio para eliminação pulmonar",
+      "Conversão da bilirrubina em hemoglobina dentro dos hepatócitos",
+      "Armazenamento definitivo da bilirrubina na vesícula biliar",
+      "Conjugação da bilirrubina com ácido glicurônico para facilitar sua excreção na bile"
+    ],
+    "correct": 3,
+    "explanation": "O fígado conjuga a bilirrubina, tornando-a mais hidrossolúvel para excreção biliar."
+  },
+  {
+    "id": "v24_med_006",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual órgão armazena a bile?",
+    "a": [
+      "Intestino grosso",
+      "Intestino delgado",
+      "Estômago",
+      "Vesícula biliar"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Vesícula biliar."
+  },
+  {
+    "id": "v24_med_007",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual órgão produz insulina?",
+    "a": [
+      "Coração",
+      "Fígado",
+      "Pâncreas",
+      "Estômago"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Pâncreas."
+  },
+  {
+    "id": "v24_med_008",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura do encéfalo coordena equilíbrio, postura e precisão dos movimentos voluntários?",
+    "a": [
+      "Tálamo",
+      "Gânglios da base",
+      "Cerebelo",
+      "Tronco encefálico"
+    ],
+    "correct": 2,
+    "explanation": "O cerebelo participa da coordenação motora, do equilíbrio e da precisão dos movimentos."
+  },
+  {
+    "id": "v24_med_009",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual grande comissura de fibras nervosas conecta os dois hemisférios cerebrais?",
+    "a": [
+      "Corpo caloso",
+      "Cápsula interna",
+      "Comissura anterior",
+      "Fórnix"
+    ],
+    "correct": 0,
+    "explanation": "O corpo caloso é a principal comissura que conecta os hemisférios cerebrais."
+  },
+  {
+    "id": "v24_med_010",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual é a unidade estrutural e funcional básica do rim, responsável pela formação da urina?",
+    "a": [
+      "Alça de Henle",
+      "Néfron",
+      "Túbulo coletor",
+      "Glomérulo"
+    ],
+    "correct": 1,
+    "explanation": "O néfron é a unidade funcional do rim e participa da filtração e do processamento do filtrado."
+  },
+  {
+    "id": "v24_med_011",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual hormônio reduz a glicemia?",
+    "a": [
+      "Insulina",
+      "Cortisol",
+      "Adrenalina",
+      "Glucagon"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Insulina."
+  },
+  {
+    "id": "v24_med_012",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual hormônio eleva a glicemia em jejum?",
+    "a": [
+      "Glucagon",
+      "Insulina",
+      "Adrenalina",
+      "Cortisol"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Glucagon."
+  },
+  {
+    "id": "v24_med_013",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual glândula produz hormônios tireoidianos?",
+    "a": [
+      "Suprarrenais",
+      "Hipófise",
+      "Tireoide",
+      "Paratireoides"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Tireoide."
+  },
+  {
+    "id": "v24_med_014",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual hormônio regula o ciclo sono-vigília?",
+    "a": [
+      "Adrenalina",
+      "Melatonina",
+      "Ocitocina",
+      "Cortisol"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Melatonina."
+  },
+  {
+    "id": "v24_med_015",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual glândula libera adrenalina na resposta aguda ao estresse?",
+    "a": [
+      "Córtex adrenal",
+      "Ilhotas pancreáticas",
+      "Medula adrenal",
+      "Hipófise anterior"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Medula adrenal."
+  },
+  {
+    "id": "v24_med_016",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual vitamina é essencial para a síntese de fatores de coagulação?",
+    "a": [
+      "Vitamina C",
+      "Vitamina D",
+      "Vitamina K",
+      "Vitamina B12"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Vitamina K."
+  },
+  {
+    "id": "v24_med_017",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "A deficiência de qual vitamina causa escorbuto?",
+    "a": [
+      "Vitamina K",
+      "Vitamina B12",
+      "Vitamina C",
+      "Vitamina D"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Vitamina C."
+  },
+  {
+    "id": "v24_med_018",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "A deficiência de qual vitamina pode causar raquitismo?",
+    "a": [
+      "Vitamina A",
+      "Vitamina D",
+      "Vitamina K",
+      "Vitamina C"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Vitamina D."
+  },
+  {
+    "id": "v24_med_019",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual mineral é central na molécula de hemoglobina?",
+    "a": [
+      "Zinco",
+      "Magnésio",
+      "Cálcio",
+      "Ferro"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Ferro."
+  },
+  {
+    "id": "v24_med_020",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual proteína muscular armazena oxigênio?",
+    "a": [
+      "Miosina",
+      "Hemoglobina",
+      "Actina",
+      "Mioglobina"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Mioglobina."
+  },
+  {
+    "id": "v24_med_021",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual é o maior órgão do corpo humano em extensão e área de superfície?",
+    "a": [
+      "Pele",
+      "Intestino delgado",
+      "Pulmões",
+      "Fígado"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Pele."
+  },
+  {
+    "id": "v24_med_022",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual osso protege o cérebro?",
+    "a": [
+      "Crânio",
+      "Coluna vertebral",
+      "Esterno",
+      "Mandíbula"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Crânio."
+  },
+  {
+    "id": "v24_med_023",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual osso é o mais longo do corpo humano?",
+    "a": [
+      "Úmero",
+      "Fêmur",
+      "Fíbula",
+      "Tíbia"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Fêmur."
+  },
+  {
+    "id": "v24_med_024",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual articulação liga o braço ao antebraço?",
+    "a": [
+      "Joelho",
+      "Cotovelo",
+      "Punho",
+      "Ombro"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Cotovelo."
+  },
+  {
+    "id": "v24_med_025",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual tecido conecta músculo ao osso?",
+    "a": [
+      "Fáscia",
+      "Cartilagem",
+      "Tendão",
+      "Ligamento"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Tendão."
+  },
+  {
+    "id": "v24_med_026",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual tecido conecta osso a osso?",
+    "a": [
+      "Tendão",
+      "Cartilagem",
+      "Fáscia",
+      "Ligamento"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Ligamento."
+  },
+  {
+    "id": "v24_med_027",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual é o principal músculo da inspiração?",
+    "a": [
+      "Diafragma",
+      "Intercostais externos",
+      "Esternocleidomastoideo",
+      "Escalenos"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Diafragma."
+  },
+  {
+    "id": "v24_med_028",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura impede que alimentos entrem na traqueia?",
+    "a": [
+      "Úvula",
+      "Palato mole",
+      "Pregas vocais",
+      "Epiglote"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Epiglote."
+  },
+  {
+    "id": "v24_med_029",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Em qual órgão a pepsina inicia a digestão química das proteínas?",
+    "a": [
+      "Duodeno",
+      "Jejuno",
+      "Esôfago",
+      "Estômago"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Estômago."
+  },
+  {
+    "id": "v24_med_030",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual órgão intestinal realiza a maior parte da absorção dos nutrientes da alimentação?",
+    "a": [
+      "Intestino grosso",
+      "Esôfago",
+      "Estômago",
+      "Intestino delgado"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Intestino delgado."
+  },
+  {
+    "id": "v24_med_031",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual segmento do tubo digestório absorve principalmente água e eletrólitos do conteúdo intestinal?",
+    "a": [
+      "Duodeno",
+      "Jejuno",
+      "Estômago",
+      "Intestino grosso"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Intestino grosso."
+  },
+  {
+    "id": "v24_med_032",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual projeção digitiforme da mucosa do intestino delgado amplia a superfície de absorção?",
+    "a": [
+      "Haustra do cólon",
+      "Pregas circulares",
+      "Criptas intestinais",
+      "Vilosidades intestinais"
+    ],
+    "correct": 3,
+    "explanation": "As vilosidades são projeções da mucosa do intestino delgado que ampliam a superfície absortiva."
+  },
+  {
+    "id": "v24_med_033",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual ácido está presente no suco gástrico?",
+    "a": [
+      "Ácido acético",
+      "Ácido carbônico",
+      "Ácido clorídrico",
+      "Ácido láctico"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Ácido clorídrico."
+  },
+  {
+    "id": "v24_med_034",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual enzima salivar inicia a digestão do amido?",
+    "a": [
+      "Pepsina",
+      "Amilase",
+      "Lipase lingual",
+      "Maltase"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Amilase."
+  },
+  {
+    "id": "v24_med_035",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual órgão filtra o sangue e forma a urina?",
+    "a": [
+      "Pulmão",
+      "Fígado",
+      "Rim",
+      "Baço"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Rim."
+  },
+  {
+    "id": "v24_med_036",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura conduz a urina dos rins à bexiga?",
+    "a": [
+      "Pelve renal",
+      "Uretra",
+      "Ureter",
+      "Ducto coletor"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Ureter."
+  },
+  {
+    "id": "v24_med_037",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura armazena urina antes da micção?",
+    "a": [
+      "Bexiga",
+      "Uretra",
+      "Ureter",
+      "Pelve renal"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Bexiga."
+  },
+  {
+    "id": "v24_med_038",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura do olho regula a quantidade de luz que entra ao controlar o diâmetro da pupila?",
+    "a": [
+      "Cristalino",
+      "Córnea",
+      "Retina",
+      "Íris"
+    ],
+    "correct": 3,
+    "explanation": "A íris ajusta o diâmetro da pupila e regula a quantidade de luz que entra no olho."
+  },
+  {
+    "id": "v24_med_039",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura ocular focaliza a luz na retina?",
+    "a": [
+      "Córnea",
+      "Retina",
+      "Íris",
+      "Cristalino"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Cristalino."
+  },
+  {
+    "id": "v24_med_040",
+    "difficulty": "dificil",
+    "category": "Medicina e Corpo Humano",
+    "q": "Quais células da retina são responsáveis pela visão em baixa luminosidade?",
+    "a": [
+      "Cones",
+      "Bastonetes",
+      "Células bipolares",
+      "Células ganglionares"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Bastonetes."
+  },
+  {
+    "id": "v24_med_041",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Em uma retina adaptada à luz intensa, qual função dos cones é especialmente importante?",
+    "a": [
+      "Regular o diâmetro da pupila por contração muscular",
+      "Transmitir impulsos visuais diretamente ao nervo óptico",
+      "Detectar luz em baixa intensidade com maior sensibilidade",
+      "Distinguir cores e oferecer alta acuidade visual"
+    ],
+    "correct": 3,
+    "explanation": "Os cones atuam melhor em ambientes iluminados e permitem visão de cores e maior resolução."
+  },
+  {
+    "id": "v24_med_042",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual nervo transmite informação visual ao cérebro?",
+    "a": [
+      "Radiação óptica",
+      "Trato óptico",
+      "Quiasma óptico",
+      "Nervo óptico"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Nervo óptico."
+  },
+  {
+    "id": "v24_med_043",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual componente do sistema vestibular detecta principalmente acelerações angulares da cabeça?",
+    "a": [
+      "Cóclea",
+      "Ossículos auditivos",
+      "Vestíbulo",
+      "Canais semicirculares"
+    ],
+    "correct": 3,
+    "explanation": "Os canais semicirculares detectam rotações da cabeça por meio do movimento da endolinfa."
+  },
+  {
+    "id": "v24_med_044",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura do ouvido interno contém o órgão de Corti, responsável pela transdução das vibrações sonoras?",
+    "a": [
+      "Canais semicirculares",
+      "Cóclea",
+      "Ossículos auditivos",
+      "Vestíbulo"
+    ],
+    "correct": 1,
+    "explanation": "A cóclea abriga o órgão de Corti, onde vibrações são convertidas em sinais nervosos."
+  },
+  {
+    "id": "v24_med_045",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual membrana do ouvido vibra inicialmente em resposta às ondas sonoras que chegam pelo canal auditivo?",
+    "a": [
+      "Tímpano",
+      "Janela oval",
+      "Janela redonda",
+      "Membrana basilar"
+    ],
+    "correct": 0,
+    "explanation": "O tímpano vibra com as ondas sonoras e transmite essa vibração aos ossículos auditivos."
+  },
+  {
+    "id": "v24_med_046",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual sistema corporal coordena respostas por impulsos elétricos?",
+    "a": [
+      "Sistema endócrino",
+      "Sistema linfático",
+      "Sistema nervoso",
+      "Sistema circulatório"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Sistema nervoso."
+  },
+  {
+    "id": "v24_med_047",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual célula é a unidade funcional do sistema nervoso?",
+    "a": [
+      "Micróglia",
+      "Oligodendrócito",
+      "Astrócito",
+      "Neurônio"
+    ],
+    "correct": 3,
+    "explanation": "A resposta correta é Neurônio."
+  },
+  {
+    "id": "v24_med_048",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Em uma sinapse química, qual evento permite que o neurotransmissor seja liberado na fenda sináptica?",
+    "a": [
+      "Entrada de cálcio e exocitose de vesículas",
+      "Abertura de canais de sódio na membrana pós-sináptica",
+      "Recaptação do neurotransmissor pela célula pós-sináptica",
+      "Degradação enzimática do neurotransmissor antes da exocitose"
+    ],
+    "correct": 0,
+    "explanation": "A chegada do potencial de ação abre canais de cálcio; o cálcio desencadeia a fusão de vesículas."
+  },
+  {
+    "id": "v24_med_049",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Na doença de Parkinson, a perda de neurônios dopaminérgicos é mais característica de qual região?",
+    "a": [
+      "Núcleo caudado",
+      "Substância negra pars compacta",
+      "Hipocampo",
+      "Córtex pré-frontal"
+    ],
+    "correct": 1,
+    "explanation": "A degeneração de neurônios dopaminérgicos da substância negra pars compacta reduz a dopamina no estriado."
+  },
+  {
+    "id": "v24_med_050",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Na doença de Alzheimer, qual combinação de alterações neuropatológicas é classicamente descrita?",
+    "a": [
+      "Degeneração de neurônios motores e inclusões de TDP-43",
+      "Corpos de Lewy e perda de neurônios dopaminérgicos",
+      "Placas de beta-amiloide e emaranhados de tau",
+      "Desmielinização e placas inflamatórias"
+    ],
+    "correct": 2,
+    "explanation": "A neuropatologia clássica envolve placas beta-amiloides e emaranhados neurofibrilares de proteína tau."
+  },
+  {
+    "id": "v24_med_051",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Após ativação e diferenciação, qual célula derivada do linfócito B secreta grandes quantidades de anticorpos?",
+    "a": [
+      "Linfócito B de memória",
+      "Plasmócito",
+      "Linfócito T citotóxico",
+      "Célula NK"
+    ],
+    "correct": 1,
+    "explanation": "Plasmócitos são células efetoras derivadas de linfócitos B e secretam anticorpos."
+  },
+  {
+    "id": "v24_med_052",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual célula imune amadurece no timo?",
+    "a": [
+      "Neutrófilo",
+      "Linfócito T",
+      "Plasmócito",
+      "Linfócito B"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Linfócito T."
+  },
+  {
+    "id": "v24_med_053",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual característica estrutural da IgE explica sua participação em reações alérgicas imediatas?",
+    "a": [
+      "Sua ligação a receptores de transferrina nas hemácias",
+      "Sua ligação a receptores FcεRI em mastócitos e basófilos",
+      "Sua ligação a receptores de acetilcolina na placa motora",
+      "Sua ligação a receptores de insulina nos hepatócitos"
+    ],
+    "correct": 1,
+    "explanation": "A IgE ligada a FcεRI pode ser entrecruzada por alérgenos, desencadeando a ativação de mastócitos e basófilos."
+  },
+  {
+    "id": "v24_med_054",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual célula sanguínea participa da defesa por fagocitose?",
+    "a": [
+      "Neutrófilo",
+      "Eosinófilo",
+      "Monócito",
+      "Basófilo"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Neutrófilo."
+  },
+  {
+    "id": "v24_med_055",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual função imunológica do baço é especialmente importante para remover microrganismos encapsulados do sangue?",
+    "a": [
+      "Secretar insulina para regular a glicemia",
+      "Filtrar o sangue e apoiar respostas contra antígenos circulantes",
+      "Produzir bile e armazená-la para a digestão de lipídios",
+      "Filtrar a linfa e promover a maturação de linfócitos T"
+    ],
+    "correct": 1,
+    "explanation": "O baço filtra o sangue e participa da resposta imune contra antígenos presentes na circulação."
+  },
+  {
+    "id": "v24_med_056",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual é o nome da pressão exercida pelo sangue nas artérias?",
+    "a": [
+      "Pressão intracraniana",
+      "Pressão arterial",
+      "Pressão venosa central",
+      "Pressão oncótica plasmática"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Pressão arterial."
+  },
+  {
+    "id": "v24_med_057",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual derivação do eletrocardiograma representa classicamente a despolarização ventricular?",
+    "a": [
+      "Complexo QRS",
+      "Onda T",
+      "Intervalo PR",
+      "Onda P"
+    ],
+    "correct": 0,
+    "explanation": "O complexo QRS corresponde à despolarização dos ventrículos."
+  },
+  {
+    "id": "v24_med_058",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "No eletroencefalograma, o que é registrado pelos eletrodos posicionados no couro cabeludo?",
+    "a": [
+      "Fluxo sanguíneo cerebral medido por ultrassom",
+      "Variações de pressão do líquido cefalorraquidiano",
+      "Diferenças de potencial elétrico associadas à atividade neuronal sincronizada",
+      "Concentração de neurotransmissores no líquor"
+    ],
+    "correct": 2,
+    "explanation": "O EEG registra diferenças de potencial geradas pela atividade elétrica cerebral, sobretudo de populações neuronais."
+  },
+  {
+    "id": "v24_med_059",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual método de imagem usa campos magnéticos e radiofrequência?",
+    "a": [
+      "Ultrassonografia",
+      "Ressonância magnética",
+      "Radiografia",
+      "Tomografia computadorizada"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Ressonância magnética."
+  },
+  {
+    "id": "v24_med_060",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual método de imagem usa radiação ionizante para formar cortes?",
+    "a": [
+      "Ressonância magnética",
+      "Ultrassonografia",
+      "Tomografia computadorizada",
+      "Radiografia"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Tomografia computadorizada."
+  },
+  {
+    "id": "v24_med_061",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual segmento de DNA contém uma sequência de informação hereditária que pode contribuir para um produto funcional?",
+    "a": [
+      "Gene",
+      "Centrômero",
+      "Cromossomo",
+      "Genoma"
+    ],
+    "correct": 0,
+    "explanation": "Um gene é uma sequência de DNA que contém informação hereditária para um produto funcional."
+  },
+  {
+    "id": "v24_med_062",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual organela produz a maior parte do ATP celular?",
+    "a": [
+      "Ribossomo",
+      "Mitocôndria",
+      "Complexo de Golgi",
+      "Retículo endoplasmático"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Mitocôndria."
+  },
+  {
+    "id": "v24_med_063",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual processo de divisão celular geralmente produz duas células-filhas geneticamente semelhantes à célula original?",
+    "a": [
+      "Mitose",
+      "Apoptose",
+      "Fissão binária",
+      "Meiose"
+    ],
+    "correct": 0,
+    "explanation": "A mitose produz, em geral, duas células-filhas geneticamente semelhantes à célula original."
+  },
+  {
+    "id": "v24_med_064",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual divisão celular reduz à metade o número de cromossomos e participa da formação de gametas?",
+    "a": [
+      "Meiose",
+      "Endocitose",
+      "Fissão binária",
+      "Mitose"
+    ],
+    "correct": 0,
+    "explanation": "A meiose reduz o número de cromossomos e participa da formação de gametas."
+  },
+  {
+    "id": "v24_med_065",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual molécula armazena a maior parte da informação genética hereditária nas células humanas?",
+    "a": [
+      "ATP",
+      "DNA",
+      "RNA ribossômico",
+      "RNA mensageiro"
+    ],
+    "correct": 1,
+    "explanation": "Nas células humanas, o DNA é a principal molécula que armazena a informação genética."
+  },
+  {
+    "id": "v24_med_066",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Como se chama a estrutura anatômica que permite a união entre dois ou mais ossos?",
+    "a": [
+      "Tendão",
+      "Cartilagem",
+      "Articulação",
+      "Ligamento"
+    ],
+    "correct": 2,
+    "explanation": "Articulação é a união anatômica entre ossos, com mobilidade variável."
+  },
+  {
+    "id": "v24_med_067",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual proteína motora dos filamentos grossos desliza sobre a actina durante a contração muscular?",
+    "a": [
+      "Actina",
+      "Tropomiosina",
+      "Troponina",
+      "Miosina"
+    ],
+    "correct": 3,
+    "explanation": "A miosina é a proteína motora que interage com a actina durante a contração muscular."
+  },
+  {
+    "id": "v24_med_068",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual proteína forma principalmente os filamentos finos do sarcômero muscular?",
+    "a": [
+      "Miosina",
+      "Actina",
+      "Troponina",
+      "Tropomiosina"
+    ],
+    "correct": 1,
+    "explanation": "A actina forma os filamentos finos do sarcômero."
+  },
+  {
+    "id": "v24_med_069",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual tipo de músculo é involuntário e reveste as paredes de órgãos como intestino e vasos sanguíneos?",
+    "a": [
+      "Músculo cardíaco",
+      "Tecido epitelial",
+      "Músculo liso",
+      "Músculo estriado esquelético"
+    ],
+    "correct": 2,
+    "explanation": "O músculo liso é involuntário e está presente nas paredes de vários órgãos e vasos."
+  },
+  {
+    "id": "v24_med_070",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual tipo de tecido muscular forma a camada contrátil do miocárdio?",
+    "a": [
+      "Músculo cardíaco",
+      "Tecido conjuntivo",
+      "Músculo estriado esquelético",
+      "Músculo liso"
+    ],
+    "correct": 0,
+    "explanation": "O miocárdio é formado por músculo estriado cardíaco."
+  },
+  {
+    "id": "v24_med_071",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual doença resulta da destruição autoimune das células beta pancreáticas?",
+    "a": [
+      "Diabetes gestacional",
+      "Diabetes insípido",
+      "Diabetes tipo 1",
+      "Diabetes tipo 2"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Diabetes tipo 1."
+  },
+  {
+    "id": "v24_med_072",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual bactéria causa a tuberculose?",
+    "a": [
+      "Escherichia coli",
+      "Streptococcus pneumoniae",
+      "Mycobacterium tuberculosis",
+      "Streptococcus pyogenes"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é Mycobacterium tuberculosis."
+  },
+  {
+    "id": "v24_med_073",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual vírus causa a síndrome da imunodeficiência adquirida?",
+    "a": [
+      "Papilomavírus humano",
+      "Influenza A",
+      "HIV",
+      "Hepatite B"
+    ],
+    "correct": 2,
+    "explanation": "A resposta correta é HIV."
+  },
+  {
+    "id": "v24_med_074",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual protozoário causa a malária?",
+    "a": [
+      "Toxoplasma gondii",
+      "Plasmodium",
+      "Trypanosoma cruzi",
+      "Entamoeba histolytica"
+    ],
+    "correct": 1,
+    "explanation": "A resposta correta é Plasmodium."
+  },
+  {
+    "id": "v24_med_075",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual bactéria é a causa mais comum de faringite estreptocócica?",
+    "a": [
+      "Streptococcus pyogenes",
+      "Haemophilus influenzae",
+      "Streptococcus pneumoniae",
+      "Staphylococcus aureus"
+    ],
+    "correct": 0,
+    "explanation": "A resposta correta é Streptococcus pyogenes."
+  },
+  {
+    "id": "v24_med_076",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual estrutura pulmonar sofre destruição de paredes e perda de elasticidade no enfisema?",
+    "a": [
+      "Bronquíolos",
+      "Brônquios",
+      "Alvéolos",
+      "Pleura"
+    ],
+    "correct": 2,
+    "explanation": "O enfisema envolve destruição das paredes alveolares e redução da elasticidade pulmonar."
+  },
+  {
+    "id": "v24_med_077",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual mediador químico é liberado por mastócitos e participa de sintomas imediatos de alergia?",
+    "a": [
+      "Leucotrieno",
+      "Histamina",
+      "Serotonina",
+      "Prostaglandina"
+    ],
+    "correct": 1,
+    "explanation": "A histamina liberada por mastócitos participa de manifestações de reações alérgicas imediatas."
+  },
+  {
+    "id": "v24_med_078",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual proteína plasmática contribui de forma predominante para a pressão oncótica do sangue?",
+    "a": [
+      "Imunoglobulina G",
+      "Albumina",
+      "Hemoglobina",
+      "Fibrinogênio"
+    ],
+    "correct": 1,
+    "explanation": "A albumina é a principal responsável pela pressão oncótica plasmática."
+  },
+  {
+    "id": "v24_med_079",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual hormônio produzido principalmente pelos rins estimula a medula óssea a produzir hemácias?",
+    "a": [
+      "Insulina",
+      "Eritropoietina",
+      "Trombopoietina",
+      "Cortisol"
+    ],
+    "correct": 1,
+    "explanation": "A eritropoietina estimula a produção de hemácias na medula óssea."
+  },
+  {
+    "id": "v24_med_080",
+    "difficulty": "genio",
+    "category": "Medicina e Corpo Humano",
+    "q": "Qual rede de capilares do néfron realiza a ultrafiltração inicial do plasma sanguíneo?",
+    "a": [
+      "Glomérulo",
+      "Ducto coletor",
+      "Alça de Henle",
+      "Túbulo proximal"
+    ],
+    "correct": 0,
+    "explanation": "O glomérulo é o tufo capilar onde ocorre a ultrafiltração inicial do plasma."
   }
 ];

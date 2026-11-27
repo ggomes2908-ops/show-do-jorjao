@@ -1,8 +1,9 @@
 (() => {
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
-  const screens = ['home','pass','question','reveal','roulette-draw','roulette-choice','roulette-wheel','roulette-target','roulette-theme','roulette-impact','duel','results'];
+  const screens = ['home','pass','question','reveal','roulette-draw','roulette-choice','roulette-wheel','roulette-target','roulette-theme','roulette-impact','duel','results','battle-draft','battle-teams','battle-pass','battle-question','battle-reveal','battle-results'];
   const state = {players:[],playerIds:[],turnOrder:[],themes:[],rounds:10,questions:[],round:0,playerIndex:0,answers:[],scores:{},history:[],questionShownAt:0,roundPoints:{},lastResults:[],duelPlayers:[],duelQuestion:null,duelIndex:0,duelAnswers:[],duelUsed:[],duelWinner:null,careerSaved:false,displayedAnswers:[],duelDisplayedAnswers:[],scoreMode:'classic',gameFormat:'shared',roundQuestionMap:{},rouletteDone:false,roulettePlayer:null,rouletteSkipFinal:false,rouletteTheme:null,roulettePendingTarget:null,rouletteBusy:false,rouletteThemeAssignments:{},rouletteThemeSharedQuestion:null,currentDisplayedQuestion:null,roundResolved:false,passAdvanceBusy:false,nextRoundBusy:false};
+  const teamBattle={active:false,teams:{A:[],B:[],C:[]},teamKeys:['A','B'],captains:{A:null,B:null},formation:'random',players:[],playerIds:[],questions:[],round:0,answers:[],scores:{A:0,B:0,C:0},roundScores:{A:0,B:0,C:0},history:[],scoreMode:'classic',questionShownAt:0,roundResolved:false,pickTeam:'A',draftPool:[],soloPlayer:null,teamNames:{A:'Equipe A',B:'Equipe B',C:'Equipe C'},answeringTeam:'A',gameFormat:'shared',roundTeams:[],roundTeamIndex:0,currentQuestions:{},winners:[]};
   const HISTORY_KEY='quizDaFirma.usedQuestions.v1';
   const CAREER_KEY='showDoJorjao.career.v2';
   const cloudConfig=window.SHOW_DO_JORJAO_CLOUD||{};
@@ -16,10 +17,10 @@
   const OFFICIAL_NAMES=['PH','MATHEUS','JORJÃO','CHARRA','GUSTAVO','YGOR','VINICIUS'];
   function readCareer(){try{return JSON.parse(localStorage.getItem(CAREER_KEY)||'{}')}catch{return {}}}
   function writeCareer(data){try{localStorage.setItem(CAREER_KEY,JSON.stringify(data))}catch{toast('Não foi possível salvar o histórico neste navegador.')}}
-  function cloudHeaders(extra={}){return {'apikey':cloudConfig.anonKey,'Authorization':'Bearer '+cloudConfig.anonKey,'Content-Type':'application/json',...extra}}
+  function cloudHeaders(extra={}){const headers={'apikey':cloudConfig.anonKey,'Content-Type':'application/json',...extra};if(/^eyJ/.test(String(cloudConfig.anonKey||''))&&!headers.Authorization)headers.Authorization='Bearer '+cloudConfig.anonKey;return headers}
   async function cloudRequest(path,options={}){if(!cloudReady)throw new Error('Supabase não configurado');const response=await fetch((cloudConfig.url.endsWith('/') ? cloudConfig.url.slice(0,-1) : cloudConfig.url)+'/rest/v1/'+path,{...options,headers:cloudHeaders(options.headers||{})});if(!response.ok){const detail=await response.text().catch(()=>response.statusText);throw new Error('Supabase '+response.status+': '+detail)}if(response.status===204)return null;const raw=await response.text();return raw?JSON.parse(raw):null}
-  async function loadCloudUsed(){if(!cloudReady)return false;try{const rows=await cloudRequest('used_questions?select=question_id');cloudUsedIds=new Set(rows.map(r=>String(r.question_id)));return true}catch(e){console.warn('Falha ao carregar perguntas usadas:',e);return false}}
-  async function claimCloudQuestions(ids){if(!cloudReady)return false;try{const result=await cloudRequest('rpc/claim_questions',{method:'POST',body:JSON.stringify({p_question_ids:ids.map(String)})});if(result!==true && result!==[true])return false;saveUsedLocal(ids);ids.forEach(id=>cloudUsedIds.add(String(id)));return true}catch(e){console.warn('Falha ao reservar perguntas:',e);return false}}
+  async function loadCloudUsed(){if(!cloudReady)return false;try{const all=[];const pageSize=1000;for(let offset=0;;offset+=pageSize){const rows=await cloudRequest(`used_questions?select=question_id&order=question_id.asc&limit=${pageSize}&offset=${offset}`);if(!Array.isArray(rows))throw new Error('Resposta inválida ao consultar perguntas usadas.');all.push(...rows);if(rows.length<pageSize)break}cloudUsedIds=new Set(all.map(r=>String(r.question_id)));return true}catch(e){console.warn('Falha ao carregar perguntas usadas:',e);return false}}
+  async function claimCloudQuestions(ids){if(!cloudReady)return false;try{const result=await cloudRequest('rpc/claim_questions',{method:'POST',body:JSON.stringify({p_question_ids:ids.map(String)})});if(result!==true)return false;saveUsedLocal(ids);ids.forEach(id=>cloudUsedIds.add(String(id)));return true}catch(e){console.warn('Falha ao reservar perguntas:',e);return false}}
   function getUsed(){try{return JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]')}catch{return []}}
   function saveUsedLocal(ids){try{const all=[...new Set([...getUsed(),...ids])];localStorage.setItem(HISTORY_KEY,JSON.stringify(all))}catch{}}
   function careerMarkup(entries){if(!entries.length)return '<p class="privacy-note">Ainda não há partidas registradas. Jogue a primeira para inaugurar o Hall da Fama!</p>';return entries.slice(0,10).map(([name,s],i)=>{const accuracy=s.answered?Math.round(s.correct/s.answered*100):0;const badges=[];if((s.wins||0)>=1)badges.push('CAMPEÃO');if((s.bestStreak||0)>=5)badges.push('SEQUÊNCIA');if(accuracy>=80&&s.answered>=10)badges.push('PRECISÃO');if((s.games||0)>=10)badges.push('VETERANO');const player=officialPlayers.find(p=>p.display_name===name);const avatar=s.avatar_url||player?.avatar_url||'';return `<button type="button" class="ranking-row career-row rank-${i+1} profile-link" data-profile-id="${player?.id||''}" ${player?'':'disabled'}><span class="rank-number">${String(i+1).padStart(2,'0')}</span><span class="career-avatar">${avatar?`<img src="${escapeHTML(avatar)}" alt="">`:'<span>★</span>'}</span><span class="career-person"><span class="rank-name">${escapeHTML(name)}</span><span class="rank-stats">${s.wins||0} vitória(s) <span>·</span> ${accuracy}% de acerto <span>·</span> ${(s.games||0)} partida(s)</span><span class="career-badges">${badges.map(b=>`<span>${b}</span>`).join('')}</span></span><span class="rank-points">${s.points||0}</span><span class="rank-unit">PTS</span></button>`}).join('')}
@@ -59,7 +60,7 @@
     const btn=$('#profile-save-photo');btn.disabled=true;btn.textContent='Salvando foto…';
     try{
       const file=pendingAvatarFile;const bitmap=await createImageBitmap(file);const size=Math.min(bitmap.width,bitmap.height);const canvas=document.createElement('canvas');canvas.width=600;canvas.height=600;const ctx=canvas.getContext('2d');ctx.drawImage(bitmap,(bitmap.width-size)/2,(bitmap.height-size)/2,size,size,0,0,600,600);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/webp',.86));if(!blob)throw new Error('Não foi possível processar a imagem.');
-      const path=`${activeProfilePlayer.id}/avatar.webp`;const base=cloudConfig.url.replace(/\/$/,'');const upload=await fetch(`${base}/storage/v1/object/player-avatars/${path}`,{method:'POST',headers:{apikey:cloudConfig.anonKey,Authorization:'Bearer '+cloudConfig.anonKey,'Content-Type':'image/webp','x-upsert':'true'},body:blob});if(!upload.ok)throw new Error(await upload.text());
+      const path=`${activeProfilePlayer.id}/avatar.webp`;const base=cloudConfig.url.replace(/\/$/,'');const uploadHeaders={apikey:cloudConfig.anonKey,'Content-Type':'image/webp','x-upsert':'true'};if(/^eyJ/.test(String(cloudConfig.anonKey||'')))uploadHeaders.Authorization='Bearer '+cloudConfig.anonKey;const upload=await fetch(`${base}/storage/v1/object/player-avatars/${path}`,{method:'POST',headers:uploadHeaders,body:blob});if(!upload.ok)throw new Error(await upload.text());
       const publicUrl=`${base}/storage/v1/object/public/player-avatars/${path}?v=${Date.now()}`;await cloudRequest(`players?id=eq.${encodeURIComponent(activeProfilePlayer.id)}`,{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify({avatar_url:publicUrl})});
       activeProfilePlayer.avatar_url=publicUrl;const idx=officialPlayers.findIndex(p=>p.id===activeProfilePlayer.id);if(idx>=0)officialPlayers[idx].avatar_url=publicUrl;if(cloudCareerCache?.[activeProfilePlayer.display_name])cloudCareerCache[activeProfilePlayer.display_name].avatar_url=publicUrl;
       $('#profile-avatar').innerHTML=avatarMarkup(publicUrl,activeProfilePlayer.display_name);pendingAvatarFile=null;$('#profile-photo-input').value='';renderCareer();toast('Foto atualizada para todos os dispositivos!');
@@ -100,10 +101,168 @@
     for(const q of shuffle(fresh)){if(selected.length>=count)break;take(q)}
     return selected.length<count?null:shuffle(selected);
   }
-  document.querySelectorAll('input[name="score-mode"]').forEach(r=>r.addEventListener('change',()=>{$$('.mode-card').forEach(c=>c.classList.toggle('selected',c.querySelector('input').checked))}));
-  document.querySelectorAll('input[name="game-format"]').forEach(r=>r.addEventListener('change',()=>{$$('.game-format-grid .mode-card').forEach(c=>c.classList.toggle('selected',c.querySelector('input').checked))}));
-  document.querySelectorAll('input[name="reading-mode"]').forEach(r=>r.addEventListener('change',()=>{$$('.reading-mode-grid .mode-card').forEach(c=>c.classList.toggle('selected',c.querySelector('input').checked))}));
-  $('#start-game').addEventListener('click',async()=>{const rows=playerRows();const names=rows.map(r=>r.querySelector('input').value.trim());const playerIds=rows.map(r=>r.dataset.playerId);if(names.length<2){toast('Selecione pelo menos 2 jogadores.');return}if(names.some(n=>!n)||playerIds.some(id=>!id)){toast('Selecione os perfis dos participantes.');return}if(new Set(playerIds).size!==playerIds.length){toast('Um jogador não pode participar duas vezes.');return}const themes=$$('#themes input:checked').map(x=>x.value);if(!themes.length){toast('Selecione pelo menos um tema.');return}const gameFormat=document.querySelector('input[name="game-format"]:checked')?.value||'shared';const needed=state.rounds*(gameFormat==='individual'?names.length:1);const startButton=$('#start-game');startButton.disabled=true;startButton.textContent='Preparando perguntas…';const historyReady=await loadCloudUsed();if(!historyReady){startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';toast('Não consegui consultar o histórico global. Verifique a internet.');return}let questions=chooseQuestions(themes,needed);if(!questions){startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';const bank=window.QUIZ_QUESTIONS.filter(q=>themes.includes(q.category));const used=new Set([...getUsed(),...cloudUsedIds]);const available=bank.filter(q=>!used.has(String(q.id))).length;toast(`Só existem ${available} perguntas inéditas nos temas escolhidos. Selecione mais temas ou reduza as rodadas.`);return}let reserved=await claimCloudQuestions(questions.map(q=>q.id));if(!reserved){await loadCloudUsed();questions=chooseQuestions(themes,needed);if(questions)reserved=await claimCloudQuestions(questions.map(q=>q.id))}if(!reserved){startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';toast('Outra partida pode ter reservado essas perguntas. Tente novamente.');return}state.careerSaved=false;state.players=names;state.playerIds=playerIds;state.turnOrder=[...names];state.themes=themes;state.questions=questions;state.gameFormat=gameFormat;state.roundQuestionMap={};state.round=0;state.playerIndex=0;state.scoreMode=document.querySelector('input[name="score-mode"]:checked')?.value||'classic';state.scores=Object.fromEntries(names.map(n=>[n,0]));state.history=[];state.roundPoints={};state.lastResults=[];state.duelWinner=null;state.rouletteDone=false;state.roulettePlayer=null;state.rouletteSkipFinal=false;state.rouletteTheme=null;state.rouletteBusy=false;state.rouletteThemeAssignments={};state.rouletteThemeSharedQuestion=null;state.currentDisplayedQuestion=null;startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';prepareRound();show('pass')});  function currentQ(){if(state.round===state.rounds-1&&state.rouletteTheme){const pool=state.questions.filter(q=>q.category===state.rouletteTheme);if(pool.length){if(state.gameFormat==='shared'){if(!state.rouletteThemeSharedQuestion)state.rouletteThemeSharedQuestion=pool[Math.floor(Math.random()*pool.length)];return state.rouletteThemeSharedQuestion}if(!state.rouletteThemeAssignments||!Object.keys(state.rouletteThemeAssignments).length){const assigned=shuffle(pool);state.rouletteThemeAssignments=Object.fromEntries(state.players.map((name,i)=>[name,assigned[i%assigned.length]]))}return state.rouletteThemeAssignments[state.turnOrder[state.playerIndex]]||state.roundQuestionMap[state.turnOrder[state.playerIndex]]}}return state.gameFormat==='individual'?state.roundQuestionMap[state.turnOrder[state.playerIndex]]:state.questions[state.round]}
+  document.querySelectorAll('input[name="score-mode"]').forEach(r=>r.addEventListener('change',()=>{$$('.mode-card').forEach(c=>c.classList.toggle('selected',c.querySelector('input')?.checked))}));
+  function syncModeCards(){
+    $$('.game-mode-grid .mode-card,.game-format-grid .mode-card,.team-formation-grid .mode-card,.reading-mode-grid .mode-card').forEach(c=>c.classList.toggle('selected',!!c.querySelector('input')?.checked));
+  }
+  function selectedGameMode(){return document.querySelector('input[name="game-mode"]:checked')?.value||'solo'}
+  function selectedGameFormat(){return document.querySelector('input[name="game-format"]:checked')?.value||'shared'}
+  function updateQuestionCountLabel(){
+    const isTeams=selectedGameMode()==='teams';
+    const title=$('#round-setting-title'),description=$('#round-setting-description'),minus=$('#round-minus'),plus=$('#round-plus');
+    if(title)title.textContent='Rodadas da partida';
+    if(description)description.textContent=isTeams?(selectedGameFormat()==='shared'?'Cada equipe responde à mesma pergunta em cada rodada.':'Cada equipe recebe uma pergunta diferente em cada rodada.'):(selectedGameFormat()==='individual'?'Cada participante recebe uma pergunta diferente por rodada.':'Todos respondem à mesma pergunta, um por vez.');
+    if(minus)minus.setAttribute('aria-label','Diminuir rodadas');if(plus)plus.setAttribute('aria-label','Aumentar rodadas');
+  }
+  document.querySelectorAll('input[name="game-mode"],input[name="game-format"],input[name="team-formation"],input[name="reading-mode"]').forEach(r=>r.addEventListener('change',()=>{
+    syncModeCards();$('#team-battle-options').hidden=selectedGameMode()!=='teams';updateQuestionCountLabel();
+  }));
+  syncModeCards();$('#team-battle-options').hidden=selectedGameMode()!=='teams';updateQuestionCountLabel();
+
+  function battleReset(){
+    teamBattle.active=true;teamBattle.teams={A:[],B:[],C:[]};teamBattle.teamKeys=['A','B'];teamBattle.captains={A:null,B:null};teamBattle.players=[];teamBattle.playerIds=[];teamBattle.questions=[];teamBattle.round=0;teamBattle.answers=[];teamBattle.scores={A:0,B:0,C:0};teamBattle.roundScores={A:0,B:0,C:0};teamBattle.history=[];teamBattle.roundResolved=false;teamBattle.draftPool=[];teamBattle.soloPlayer=null;teamBattle.answeringTeam='A';
+    teamBattle.scoreMode=document.querySelector('input[name="score-mode"]:checked')?.value||'classic';
+    teamBattle.formation=document.querySelector('input[name="team-formation"]:checked')?.value||'random';
+    teamBattle.teamNames={A:'Equipe A',B:'Equipe B',C:'Equipe C'};teamBattle.gameFormat=selectedGameFormat();teamBattle.roundTeams=[];teamBattle.roundTeamIndex=0;teamBattle.currentQuestions={};teamBattle.winners=[];
+  }
+  function battlePlayerStats(player){
+    const index=teamBattle.players.indexOf(player),id=teamBattle.playerIds[index];
+    const local=readCareer()[id]||{},cloud=(cloudCareerCache||{})[player]||{};
+    const answered=Number(cloud.answered??local.answered)||0,correct=Number(cloud.correct??local.correct)||0;
+    return {answered,correct,accuracy:answered?Math.round(correct/answered*100):0};
+  }
+  function battlePerformance(player){return battlePlayerStats(player).accuracy}
+  function battlePlayerAvatar(player){
+    const index=teamBattle.players.indexOf(player),id=teamBattle.playerIds[index],official=officialPlayers.find(p=>String(p.id)===String(id)),local=readCareer()[id]||{},url=official?.avatar_url||local.avatar_url||'';
+    return url?`<img class="battle-player-avatar" src="${escapeHTML(url)}" alt="Foto de ${escapeHTML(player)}" loading="lazy">`:`<span class="battle-player-avatar battle-player-avatar-fallback" aria-hidden="true">${escapeHTML(String(player||'?').trim().slice(0,1).toUpperCase())}</span>`;
+  }
+  function battlePlayerLine(player){const stats=battlePlayerStats(player);return `<span class="battle-player-line">${battlePlayerAvatar(player)}<span class="battle-player-meta"><b>${escapeHTML(player)}</b><small>${stats.accuracy}% de aproveitamento · ${stats.correct}/${stats.answered} acertos</small></span></span>`}
+  function battleTeamName(team){return (teamBattle.teamNames?.[team]||`Equipe ${team}`).trim()}
+  function battleScoreMarkup(){return teamBattle.teamKeys.map(k=>`<div class="battle-team-score"><strong>${escapeHTML(battleTeamName(k))}</strong><b>${teamBattle.scores[k]||0}</b><small>${teamBattle.teams[k].length} participante(s)</small></div>`).join('')}
+  function battleAnimateDraw(title,names,duration=2200,finalText=''){
+    const pool=names.length?names:['Sorteando'];
+    return new Promise(resolve=>{
+      let overlay=document.getElementById('battle-draw-overlay');
+      if(!overlay){overlay=document.createElement('div');overlay.id='battle-draw-overlay';overlay.className='battle-draw-overlay';document.body.appendChild(overlay)}
+      overlay.innerHTML=`<div class="battle-draw-card"><div class="eyebrow">SHOW DO JORJÃO</div><h2>${escapeHTML(title)}</h2><div class="battle-draw-name">Preparando...</div><div class="battle-draw-track"><span></span></div></div>`;
+      overlay.classList.add('is-visible');const label=overlay.querySelector('.battle-draw-name');let ticks=0;
+      const interval=setInterval(()=>{label.textContent=pool[ticks++%pool.length]},75);
+      setTimeout(()=>{clearInterval(interval);label.textContent=finalText||pool[pool.length-1];overlay.classList.add('is-winner');setTimeout(()=>{overlay.classList.remove('is-visible','is-winner');resolve()},850)},duration);
+    });
+  }
+  function splitRandomTeams(players){
+    const shuffled=shuffle([...players]),teams={A:[],B:[],C:[]};
+    if(shuffled.length%2){teams.C.push(shuffled.pop());teamBattle.soloPlayer=teams.C[0];teamBattle.teamKeys=['A','B','C']}
+    else teamBattle.teamKeys=['A','B'];
+    shuffled.forEach((player,index)=>teams[index%2===0?'A':'B'].push(player));return teams;
+  }
+  function isValidBattleTeams(teams,players){
+    const assigned=[...(teams.A||[]),...(teams.B||[]),...(teams.C||[])];
+    return !!teams.A?.length&&!!teams.B?.length&&assigned.length===players.length&&new Set(assigned).size===assigned.length&&players.every(player=>assigned.includes(player))&&((players.length%2===1)?teams.C?.length===1:!(teams.C||[]).length);
+  }
+  function calculateBattlePoints(correct,elapsed,mode){if(!correct)return 0;if(mode!=='speed')return 1;return elapsed<=5?3:elapsed<=10?2:1}
+  function battleBegin(teams){
+    if(!isValidBattleTeams(teams,teamBattle.players)){toast('A formação das equipes está incompleta. Revise a distribuição.');return}
+    teamBattle.teams=teams;teamBattle.round=0;teamBattle.scores={A:0,B:0,C:0};teamBattle.history=[];battlePrepareRound();
+  }
+  function battleRenderTeamSetup(){
+    const host=$('#battle-team-summary');
+    host.innerHTML=teamBattle.teamKeys.map(k=>`<section class="draft-team-preview"><h3>${escapeHTML(k==='C'?'Equipe solo':`Equipe ${k}`)} · ${teamBattle.teams[k].length} participante(s)</h3><div class="battle-team-roster">${teamBattle.teams[k].map(battlePlayerLine).join('')}</div><label class="battle-team-name-label">Nome da equipe<input id="battle-final-name-${k}" maxlength="22" value="${escapeHTML(k==='A'?'Equipe A':k==='B'?'Equipe B':'Equipe C')}"></label></section>`).join('');
+    show('battle-teams');
+  }
+  $('#battle-confirm-team-names').addEventListener('click',()=>{
+    const names={};for(const k of teamBattle.teamKeys){names[k]=$(`#battle-final-name-${k}`)?.value.trim()||(k==='A'?'Equipe A':k==='B'?'Equipe B':'Equipe C')}
+    if(new Set(Object.values(names).map(x=>x.toLocaleLowerCase('pt-BR'))).size!==Object.keys(names).length){toast('Cada equipe precisa ter um nome diferente.');return}
+    teamBattle.teamNames=names;battleBegin(teamBattle.teams);
+  });
+  function battleQuestionFor(team){
+    if(teamBattle.gameFormat==='shared')return teamBattle.questions[teamBattle.round];
+    const teamIndex=teamBattle.teamKeys.indexOf(team);return teamBattle.questions[teamBattle.round*teamBattle.teamKeys.length+teamIndex];
+  }
+  function battlePrepareRound(){
+    teamBattle.answers=[];teamBattle.roundResolved=false;teamBattle.roundScores={A:0,B:0,C:0};teamBattle.roundTeams=shuffle([...teamBattle.teamKeys]);teamBattle.roundTeamIndex=0;teamBattle.answeringTeam=teamBattle.roundTeams[0];
+    $('#battle-round-label').textContent=`RODADA ${teamBattle.round+1} DE ${state.rounds}`;
+    $('#battle-question-round').textContent=`RODADA ${teamBattle.round+1} DE ${state.rounds}`;
+    $('#battle-question-number').textContent=`${teamBattle.round+1} / ${state.rounds}`;
+    $('#battle-progress-bar').style.width=((teamBattle.round+1)/state.rounds*100)+'%';
+    battleUpdatePass();show('battle-pass');
+  }
+  function battleUpdatePass(){
+    const team=teamBattle.answeringTeam,roster=teamBattle.teams[team]||[];
+    $('#battle-active-player').textContent=battleTeamName(team);
+    $('#battle-team-label').textContent=roster.length===1?'Equipe formada por um único participante.':`${roster.length} integrantes · conversem e decidam uma resposta em conjunto.`;
+    const avatar=$('#battle-pass-avatar');if(avatar)avatar.innerHTML=`<div class="battle-team-turn-avatars ${roster.length===1?'single':''}" aria-label="${roster.length} integrante(s) de ${escapeHTML(battleTeamName(team))}">${roster.map(battlePlayerAvatar).join('')}</div>`;
+    $('#battle-score-mini').textContent=teamBattle.teamKeys.map(k=>`${battleTeamName(k)} ${teamBattle.scores[k]||0}`).join('  ·  ');const live=battleScoreMarkup();$('#battle-live-score-pass').innerHTML=live;$('#battle-live-score-question').innerHTML=live;
+    $('#battle-turn-list').innerHTML=teamBattle.roundTeams.map(k=>`<span class="turn-chip ${k===team?'active':''} ${teamBattle.answers.some(a=>a.team===k)?'done':''}">${escapeHTML(battleTeamName(k))}</span>`).join('');
+  }
+  function battleShowQuestion(){
+    const q=battleQuestionFor(teamBattle.answeringTeam);if(!q){toast('Não foi possível localizar a pergunta desta equipe.');return}
+    $('#battle-question-category').textContent=q.category;$('#battle-question-text').textContent=q.q;$('#battle-answer-feedback').textContent=`Resposta da equipe: ${battleTeamName(teamBattle.answeringTeam)}`;
+    const host=$('#battle-answer-options');host.innerHTML='';shuffle(q.a.map((text,index)=>({text,index}))).forEach((item,i)=>{const b=document.createElement('button');b.className='answer-option';b.innerHTML=`<span class="answer-letter">${'ABCD'[i]}</span><span>${escapeHTML(item.text)}</span>`;b.addEventListener('click',()=>battleSubmit(item.index));host.appendChild(b)});
+    show('battle-question');teamBattle.questionShownAt=performance.now();
+  }
+  function battleSubmit(choice){
+    if(teamBattle.roundResolved||teamBattle.answers.some(a=>a.team===teamBattle.answeringTeam))return;
+    const team=teamBattle.answeringTeam,q=battleQuestionFor(team),elapsed=(performance.now()-teamBattle.questionShownAt)/1000,correct=choice===q.correct,points=calculateBattlePoints(correct,elapsed,teamBattle.scoreMode);
+    teamBattle.answers.push({team,choice,correct,elapsed,points,questionId:q.id,question:q.q,category:q.category,correctAnswer:q.a[q.correct],explanation:q.explanation||''});$$('#battle-answer-options .answer-option').forEach(b=>b.disabled=true);
+    $('#battle-answer-feedback').textContent='Resposta da equipe registrada!';setTimeout(()=>{
+      teamBattle.roundTeamIndex++;
+      if(teamBattle.roundTeamIndex<teamBattle.roundTeams.length){teamBattle.answeringTeam=teamBattle.roundTeams[teamBattle.roundTeamIndex];battleUpdatePass();show('battle-pass')}
+      else battleReveal();
+    },650);
+  }
+  function battleReveal(){
+    if(teamBattle.roundResolved)return;teamBattle.roundResolved=true;
+    teamBattle.answers.forEach(a=>{teamBattle.roundScores[a.team]+=a.points;teamBattle.scores[a.team]+=a.points});
+    teamBattle.history.push({round:teamBattle.round+1,answers:teamBattle.answers.map(a=>({...a}))});
+    const first=teamBattle.answers[0];$('#battle-reveal-answer').textContent='Rodada concluída';
+    $('#battle-reveal-explanation').textContent='Confira as respostas e a pontuação de cada equipe nesta rodada.';
+    $('#battle-round-score').innerHTML=battleScoreMarkup()+`<div class="battle-round-answer-list">${teamBattle.answers.map(a=>`<p><b>${escapeHTML(battleTeamName(a.team))}:</b> ${a.correct?'Acertou':'Errou'} · ${a.points>0?'+'+a.points+' ponto(s)':'0 ponto'}<br><span class="privacy-note">${escapeHTML(a.category)} — ${escapeHTML(a.question)}<br>Correta: ${escapeHTML(a.correctAnswer)}</span></p>`).join('')}</div>`;
+    $('#battle-next-round').textContent=teamBattle.round+1>=state.rounds?'Ver resultado final →':'Próxima rodada →';show('battle-reveal');
+  }
+  function battleFinish(){
+    const ordered=[...teamBattle.teamKeys].sort((a,b)=>(teamBattle.scores[b]||0)-(teamBattle.scores[a]||0)),top=teamBattle.scores[ordered[0]]||0,winners=ordered.filter(k=>(teamBattle.scores[k]||0)===top);teamBattle.winners=winners;
+    const headline=winners.length>1?`EMPATE ENTRE ${winners.map(k=>battleTeamName(k)).join(' E ')}`:`${battleTeamName(winners[0]).toUpperCase()} VENCEU!`;
+    $('#battle-winner').textContent=headline;$('#battle-winner').hidden=true;
+    $('#battle-results-subtitle').textContent=`${state.rounds} rodadas · ${teamBattle.teamKeys.length} equipes · ${teamBattle.players.length} participantes · partida casual`;
+    $('#battle-final-score').innerHTML=battleScoreMarkup();
+    $('#battle-match-summary').innerHTML=`<h3>Resumo da partida</h3><p>${state.rounds} rodadas disputadas. ${teamBattle.gameFormat==='shared'?'Todas as equipes responderam às mesmas perguntas.':'Cada equipe recebeu perguntas diferentes em cada rodada.'}</p><div class="draft-team-previews">${teamBattle.teamKeys.map(k=>`<section class="draft-team-preview"><h4>${escapeHTML(battleTeamName(k))}</h4><div class="battle-team-roster">${teamBattle.teams[k].map(battlePlayerLine).join('')}</div></section>`).join('')}</div><h4>Respostas por rodada</h4><ol>${teamBattle.history.map(h=>`<li><b>Rodada ${h.round}</b><ul>${h.answers.map(a=>`<li>${escapeHTML(battleTeamName(a.team))}: ${a.correct?'acertou':'errou'} — ${escapeHTML(a.question)} <span class="privacy-note">(correta: ${escapeHTML(a.correctAnswer)})</span></li>`).join('')}</ul></li>`).join('')}</ol><p class="privacy-note">Partida casual: não altera Hall da Fama, XP, conquistas, ranking ou estatísticas individuais permanentes.</p>`;
+    const photo=$('#battle-jorjao-photo'),line=$('#battle-jorjao-line'),placeholder=$('#battle-jorjao-placeholder'),button=$('#battle-reveal-winner');photo.src='jorjao-esqueceu.webp';photo.alt='Jorjão pensando no resultado';line.textContent='Calma, não esqueci o resultado não!';placeholder.classList.remove('sad-reveal','winner-reveal');button.hidden=false;show('battle-results');teamBattle.active=false;
+  }
+  $('#battle-reveal-winner').addEventListener('click',()=>{
+    const box=$('#battle-jorjao-placeholder');box.classList.remove('sad-reveal');box.classList.add('winner-reveal');$('#battle-jorjao-photo').src='jorjao-lembrou.webp';$('#battle-jorjao-photo').alt='Jorjão lembrando o resultado da batalha';$('#battle-jorjao-line').textContent='Lembrei agora!';$('#battle-winner').hidden=false;$('#battle-reveal-winner').hidden=true;
+  });
+  async function startTeamBattle(names,ids,themes){
+    battleReset();teamBattle.players=[...names];teamBattle.playerIds=[...ids];const teamCount=names.length%2?3:2,needed=state.rounds*(teamBattle.gameFormat==='individual'?teamCount:1),button=$('#start-game');button.disabled=true;button.textContent='Preparando batalha…';
+    try{
+      const ready=await loadCloudUsed();if(!ready)throw new Error('Não consegui consultar o histórico global. Verifique a internet.');
+      let questions=chooseQuestions(themes,needed);if(!questions)throw new Error(`Não há perguntas inéditas suficientes. Este formato precisa de ${needed} perguntas para ${state.rounds} rodadas.`);
+      let reserved=await claimCloudQuestions(questions.map(q=>q.id));if(!reserved){await loadCloudUsed();questions=chooseQuestions(themes,needed);if(questions)reserved=await claimCloudQuestions(questions.map(q=>q.id))}if(!reserved)throw new Error('As perguntas foram reservadas por outra partida. Tente novamente.');teamBattle.questions=questions;
+      if(teamBattle.formation==='random'){
+        const teams=splitRandomTeams(names),labels=teams.A.map(n=>`${n} · Equipe A`).concat(teams.B.map(n=>`${n} · Equipe B`),teams.C.map(n=>`${n} · Equipe C`));
+        await battleAnimateDraw('Sorteando todos os participantes',labels,2800,'Equipes definidas!');teamBattle.teams=teams;battleRenderTeamSetup();
+      }else{
+        const pool=[...names];if(pool.length%2){const solo=pool.splice(Math.floor(Math.random()*pool.length),1)[0];teamBattle.teams.C=[solo];teamBattle.soloPlayer=solo;teamBattle.teamKeys=['A','B','C']}else teamBattle.teamKeys=['A','B'];
+        const first=pool.splice(Math.floor(Math.random()*pool.length),1)[0],second=pool.splice(Math.floor(Math.random()*pool.length),1)[0];teamBattle.teams.A=[first];teamBattle.teams.B=[second];teamBattle.captains={A:first,B:second};teamBattle.draftPool=pool;
+        await battleAnimateDraw('Sorteio dos cabeças de chave',shuffle([...names]),2500,`Capitães: ${first} e ${second}${teamBattle.soloPlayer?` · ${teamBattle.soloPlayer} fica na equipe solo`:''}`);
+        teamBattle.pickTeam=Math.random()<.5?'A':'B';await battleAnimateDraw('Sorteio de quem escolhe primeiro',[`Equipe ${teamBattle.pickTeam}`,`Equipe ${teamBattle.pickTeam==='A'?'B':'A'}`],1200,`Equipe ${teamBattle.pickTeam} começa escolhendo`);battleRenderDraft();show('battle-draft');
+      }
+    }catch(error){toast(error.message||'Não foi possível iniciar a batalha.');teamBattle.active=false}
+    finally{button.disabled=false;button.innerHTML='Começar partida <span>→</span>'}
+  }
+  function battleRenderDraft(){
+    const host=$('#battle-draft-picks'),rosters=['A','B',...(teamBattle.teamKeys.includes('C')?['C']:[])].map(k=>`<section class="draft-team-preview"><h3>${escapeHTML(k==='C'?'Equipe solo':`Equipe ${k}`)} · ${teamBattle.teams[k].length} jogador(es)</h3><div class="battle-team-roster">${teamBattle.teams[k].map(battlePlayerLine).join('')||'<span class="privacy-note">Aguardando capitão</span>'}</div></section>`).join('');
+    if(!teamBattle.draftPool.length){host.innerHTML=`<div class="draft-team-previews">${rosters}</div><p class="privacy-note">Todas as equipes estão formadas. Confira a escalação.</p><button id="battle-start-draft-match" class="btn btn-primary">Ver resumo das equipes →</button>`;$('#battle-start-draft-match').addEventListener('click',battleRenderTeamSetup);return}
+    const team=teamBattle.pickTeam;host.innerHTML=`<div class="draft-team-previews">${rosters}</div><h2>Vez de ${escapeHTML(`Equipe ${team}`)}</h2><p>Capitão ${escapeHTML(teamBattle.captains[team])}, escolha um integrante.</p><div class="draft-player-grid">${teamBattle.draftPool.map(p=>`<button type="button" class="draft-player" data-player="${escapeHTML(p)}">${battlePlayerLine(p)}</button>`).join('')}</div>`;
+    host.querySelectorAll('[data-player]').forEach(btn=>btn.addEventListener('click',()=>{const player=btn.dataset.player;if(!teamBattle.draftPool.includes(player))return;teamBattle.teams[team].push(player);teamBattle.draftPool=teamBattle.draftPool.filter(x=>x!==player);teamBattle.pickTeam=team==='A'?'B':'A';battleRenderDraft()}));
+  }
+  $('#battle-show-question').addEventListener('click',battleShowQuestion);
+  $('#battle-back-pass').addEventListener('click',()=>{battleUpdatePass();show('battle-pass')});
+  $('#battle-next-round').addEventListener('click',()=>{if(teamBattle.round+1>=state.rounds)battleFinish();else{teamBattle.round++;battlePrepareRound()}});
+  $('#battle-cancel-draft').addEventListener('click',()=>{if(confirm('Cancelar a formação das equipes?')){teamBattle.active=false;show('home')}});$('#battle-back-team-setup').addEventListener('click',()=>show('battle-draft'));
+  $('#battle-quit').addEventListener('click',()=>{if(confirm('Sair da batalha? O resultado parcial não será registrado.')){teamBattle.active=false;show('home')}});
+  $('#battle-new-game').addEventListener('click',()=>show('home'));
+  $('#start-game').addEventListener('click',async()=>{const rows=playerRows();const names=rows.map(r=>r.querySelector('input').value.trim());const playerIds=rows.map(r=>r.dataset.playerId);if(names.length<2){toast('Selecione pelo menos 2 jogadores.');return}if(names.some(n=>!n)||playerIds.some(id=>!id)){toast('Selecione os perfis dos participantes.');return}if(new Set(playerIds).size!==playerIds.length){toast('Um jogador não pode participar duas vezes.');return}const themes=$$('#themes input:checked').map(x=>x.value);if(!themes.length){toast('Selecione pelo menos um tema.');return}const gameMode=selectedGameMode(),gameFormat=selectedGameFormat();if(gameMode==='teams'){ if(new Set(names.map(n=>n.trim().toLocaleLowerCase('pt-BR'))).size!==names.length){toast('Na Batalha de Equipes, cada participante precisa ter um nome diferente.');return}await startTeamBattle(names,playerIds,themes);return}const needed=state.rounds*(gameFormat==='individual'?names.length:1);const startButton=$('#start-game');startButton.disabled=true;startButton.textContent='Preparando perguntas…';const historyReady=await loadCloudUsed();if(!historyReady){startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';toast('Não consegui consultar o histórico global. Verifique a internet.');return}let questions=chooseQuestions(themes,needed);if(!questions){startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';const bank=window.QUIZ_QUESTIONS.filter(q=>themes.includes(q.category));const used=new Set([...getUsed(),...cloudUsedIds]);const available=bank.filter(q=>!used.has(String(q.id))).length;toast(`Só existem ${available} perguntas inéditas nos temas escolhidos. Selecione mais temas ou reduza as rodadas.`);return}let reserved=await claimCloudQuestions(questions.map(q=>q.id));if(!reserved){await loadCloudUsed();questions=chooseQuestions(themes,needed);if(questions)reserved=await claimCloudQuestions(questions.map(q=>q.id))}if(!reserved){startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';toast('Outra partida pode ter reservado essas perguntas. Tente novamente.');return}state.careerSaved=false;state.players=names;state.playerIds=playerIds;state.turnOrder=[...names];state.themes=themes;state.questions=questions;state.gameFormat=gameFormat;state.roundQuestionMap={};state.round=0;state.playerIndex=0;state.scoreMode=document.querySelector('input[name="score-mode"]:checked')?.value||'classic';state.scores=Object.fromEntries(names.map(n=>[n,0]));state.history=[];state.roundPoints={};state.lastResults=[];state.duelWinner=null;state.rouletteDone=false;state.roulettePlayer=null;state.rouletteSkipFinal=false;state.rouletteTheme=null;state.rouletteBusy=false;state.rouletteThemeAssignments={};state.rouletteThemeSharedQuestion=null;state.currentDisplayedQuestion=null;startButton.disabled=false;startButton.innerHTML='Começar partida <span>→</span>';prepareRound();show('pass')});  function currentQ(){if(state.round===state.rounds-1&&state.rouletteTheme){const pool=state.questions.filter(q=>q.category===state.rouletteTheme);if(pool.length){if(state.gameFormat==='shared'){if(!state.rouletteThemeSharedQuestion)state.rouletteThemeSharedQuestion=pool[Math.floor(Math.random()*pool.length)];return state.rouletteThemeSharedQuestion}if(!state.rouletteThemeAssignments||!Object.keys(state.rouletteThemeAssignments).length){const assigned=shuffle(pool);state.rouletteThemeAssignments=Object.fromEntries(state.players.map((name,i)=>[name,assigned[i%assigned.length]]))}return state.rouletteThemeAssignments[state.turnOrder[state.playerIndex]]||state.roundQuestionMap[state.turnOrder[state.playerIndex]]}}return state.gameFormat==='individual'?state.roundQuestionMap[state.turnOrder[state.playerIndex]]:state.questions[state.round]}
   function prepareRound(){state.currentDisplayedQuestion=null;state.roundResolved=false;state.answers=[];if(state.round===0){const offset=Math.floor(Math.random()*state.players.length);state.turnOrder=[...state.players.slice(offset),...state.players.slice(0,offset)]}else{state.turnOrder=[...state.turnOrder.slice(1),state.turnOrder[0]]}if(state.gameFormat==='individual'){const start=state.round*state.players.length;const assigned=shuffle(state.questions.slice(start,start+state.players.length));state.roundQuestionMap=Object.fromEntries(state.players.map((name,i)=>[name,assigned[i]]))}else{state.roundQuestionMap={}}state.playerIndex=0;state.roundPoints={};$('#round-label').textContent=`RODADA ${state.round+1} DE ${state.rounds}`;$('#question-round').textContent=`RODADA ${state.round+1} DE ${state.rounds}`;$('#progress-bar').style.width=((state.round+1)/state.rounds*100)+'%';updatePassScreen()}
   function updatePassScreen(){const name=state.turnOrder[state.playerIndex];$('#active-player-name').textContent=name;const official=officialPlayers.find(p=>String(p.display_name||'').trim().toLocaleUpperCase('pt-BR')===String(name||'').trim().toLocaleUpperCase('pt-BR'));const avatar=$('#pass-avatar');if(avatar){if(official?.avatar_url){avatar.innerHTML=`<img src="${escapeHTML(official.avatar_url)}" alt="Foto de ${escapeHTML(name)}" loading="eager">`;const img=avatar.querySelector('img');img.addEventListener('error',()=>{avatar.innerHTML='<span aria-hidden="true">🤫</span>'},{once:true})}else{avatar.innerHTML='<span aria-hidden="true">🤫</span>'}}$('#score-mini').textContent=state.answers.length+' / '+state.players.length+' respostas';$('#turn-list').innerHTML=state.turnOrder.map((p,i)=>`<span class="turn-chip ${i<state.playerIndex?'done':''}">${i<state.playerIndex?'✓ ':''}${escapeHTML(p)}</span>`).join('');$('#show-question').textContent='Estou pronto para responder →';}
   function clearReadingTimer(){if(readingTimer){clearInterval(readingTimer);readingTimer=null}}

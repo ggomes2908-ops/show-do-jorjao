@@ -1,0 +1,68 @@
+{
+  "version": "V25",
+  "base": "show-do-jorjao-main(2).zip (original project sent by user)",
+  "question_bank": {
+    "total": 1440,
+    "categories": 18,
+    "reviewed_categories": [
+      "Astronomia",
+      "Cinema, Séries e Cultura Pop",
+      "Mitologia e Civilizações Antigas",
+      "Filosofia e Pensamento",
+      "Medicina e Corpo Humano"
+    ],
+    "reviewed_questions": 400,
+    "changed_questions": 366,
+    "rewritten_stems": 104,
+    "options_or_answer_key_changed": 366,
+    "explanations_changed": 100,
+    "per_category": {
+      "Astronomia": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Cinema, Séries e Cultura Pop": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Mitologia e Civilizações Antigas": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Filosofia e Pensamento": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      },
+      "Medicina e Corpo Humano": {
+        "total": 80,
+        "dificil": 40,
+        "genio": 40
+      }
+    }
+  },
+  "supabase": {
+    "publishable_key_header_fixed": true,
+    "used_questions_pagination": true,
+    "record_player_stats_uuid_migration_added": true,
+    "claim_questions_migration_added": true,
+    "live_connection_verified": false,
+    "live_connection_note": "The execution environment could not resolve/access the Supabase project host; run the supplied SQL migration and diagnostic query in the reactivated project."
+  },
+  "tests": {
+    "node_check_app": true,
+    "node_check_questions": true,
+    "v24_team_battle_test": true,
+    "v25_review_test": true,
+    "real_browser_test": false,
+    "live_supabase_integration_test": false
+  },
+  "notes": [
+    "Batalha de Equipes continues to avoid permanent individual career writes.",
+    "Run supabase-v25-migration.sql in the Supabase SQL Editor before testing the deployed app.",
+    "supabase-v25-migration.sql assumes public.players already exists."
+  ]
+}
